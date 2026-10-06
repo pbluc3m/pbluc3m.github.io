@@ -69,7 +69,7 @@ Using ML to identify vulnerabilities in current protocols, Applying Explainable 
 
 ::: {.callout-tip icon=true}
 ### Join the Lab
-I am always looking for motivated **PhD students and Postdocs** interested in Wireless Networking and/or AI. 
+I'm always looking for **motivated PhD** students interested in wireless networking and/or AI. I **don't currently have postdoc openings**, unless you are an **exceptional candidate** (e.g., with publications in CORE A* conferences such as ACM MobiCom, ACM SIGCOMM or IEEE INFOCOM, or in JCR Q1 journals such as IEEE/ACM Transactions on Networking or IEEE Transactions on Mobile Computing).
 
 If you are interested in joining my research group, please send me your CV and a brief statement of interest. To ensure your email is processed, you **must** use the following subject line format (replacing the bracketed text with my office number found on this site):
 

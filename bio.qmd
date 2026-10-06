@@ -4,9 +4,9 @@ title: "Bio"
 
 ## Short bio
 
-Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and his current role as Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School.
+Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School. He currently serves as Deputy Director of Institute IMDEA Networks. 
 
-With over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters and Elsevier Computer Networks. Currently, he is an Associate Editor for IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.
+With over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters, Elsevier Computer Networks, IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.
 
 His research leadership includes serving as Principal Investigator for 8 projects and 8 research contracts, with additional participation in over 40 national and international initiatives. His work has influenced industry standards, including contributions to the IETF, IEEE 802.11, and ETSI MEC, and he holds a patent for energy-saving 802.11 interfaces.
 
@@ -31,6 +31,7 @@ A Senior Member of the IEEE, Professor Serrano has held prestigious visiting pos
 
 ## Awards & Highlights 
 
+* **[2026-09-16]** The paper [srsLTE: An Open-Source Platform for LTE Evolution and Experimentation](https://dl.acm.org/doi/10.1145/2980159.2980163) has been selected for the [WiNTECH 2026 Test-of-Time Award](https://acm-wintech.github.io/2026/program.html#program).
 * **[2025-12-15]** Outstanding Thesis Award in Telematic Engineering (2023/24) for Jesús Pérez Valero, [PDF link](./pdfs/2025-12-15-premio-extraordinario.pdf)
 * **[2022-02-17]** Distinguished Member of the 2022 INFOCOM Technical Program Commitee, [PDF link](./pdfs/2022-02-17-infocom-distinguished-tpc.pdf)
 * **[2021-12-02]** Outstanding Thesis Award in Telematic Engineering (2015/16) for Ginés García Avilés, [web link](https://www.uc3m.es/doctorado/premios-extraordinarios-doctorado/premiados-20-21)
@@ -41,7 +42,7 @@ A Senior Member of the IEEE, Professor Serrano has held prestigious visiting pos
 * **[2020-05-11]** UC3M Excellence Award 2019 in the cathegory of Young Research Excellence Awards 2019, [PDF link](./pdfs/2019-05-10-excelencia.pdf)
 * **[2018-07-06]** The paper [Fair Coexistence of Scheduled and Random Access Wireless Networks: Unlicensed LTE/WiFi](https://ieeexplore.ieee.org/document/8007247) among the 50 most popular in IEEE/ACM Transactions on Networking for the 5th month in a row!
 * **[2016-12-13]**  Outstanding Thesis Award in Telematic Engineering (2015/16) for Pablo Salvador, [web link](https://www.uc3m.es/doctorado/premios-extraordinarios-doctorado/premiados15-16)
-* **[2016-10-03]** ACM WiNTECH 2016 Best Paper Award
+* **[2016-10-03]** ACM WiNTECH 2016 Best Paper Award for [srsLTE: An Open-Source Platform for LTE Evolution and Experimentation](https://dl.acm.org/doi/10.1145/2980159.2980163) 
 * **[2015-09-29]** Elevated to IEEE Senior Member, [email](./pdfs/2015-09-29-ieee-senior.pdf)
 * **[2014-11-28]** Outstanding Thesis Award in Telematic Engineering (2013/14) for Andrés García-Saavedra, [web link](https://www.uc3m.es/phdprogram/outstanding-thesis-awards/recipients-13-14)
 * **[2009-01-20]** Outstanding Thesis Award in Telematic Engineering (2007/08), [web link](https://www.uc3m.es/phdprogram/outstanding-thesis-awards/recipients-07-08)

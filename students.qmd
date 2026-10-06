@@ -58,6 +58,7 @@ I have the privilege of working with a talented group of students at various sta
 
 
 ### Undergraduate Alumni (BSc)
+* **Isabel Schweim** (2024-09-29), co-supervised with Juan M. Montes. Grado en Ingeniería Telemática. 
 * **Marcos Martínez Manzano** (2024-09-24). Doble Grado en Ing. Informática y ADE.
 * **David Colomino Murillo** (2023-07-13). Grado en Ingeniería Telemática.
 * **Paula Capel Silveiro** (2023-07-13). Grado en Ingeniería de Sonido e Imagen.
@@ -101,3 +102,8 @@ I have the privilege of working with a talented group of students at various sta
 * **Elena López Orgaz** (2012-10-08). Tutor.
 * **Miriam Marciel Noguera** (2012-09-27).
 * **Guillermo Fernández Gutiérrez** (2012-07-10). Tutor.
+
+#### Internships 
+
+* **Didier Gamiette**, June - August 2026
+* **Emmanuel Mera**, June - July 2023.
