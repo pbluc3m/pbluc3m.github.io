@@ -25,7 +25,7 @@ El texto completo con los fundamentos de la teoría de colas: procesos de Poisso
 [Descargar PDF](pdfs/introduccion-teoria-colas.pdf){.btn .btn-primary .mt-2}
 
 ::: {.text-muted .small}
-Actualizado: Oct 2024
+Actualizado: Dic 2026
 :::
 
 :::
@@ -42,7 +42,7 @@ Colección de ejercicios prácticos con problemas resueltos para afianzar los co
 [Descargar PDF](pdfs/boletin-problemas.pdf){.btn .btn-outline-primary .mt-2}
 
 ::: {.text-muted .small}
-Versión: Jun 2025
+Versión: Dic 2026
 :::
 
 :::
