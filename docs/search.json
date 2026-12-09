@@ -1,54 +1,5 @@
 [
   {
-    "objectID": "CLAUDE.html",
-    "href": "CLAUDE.html",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.\n\n\nThis is a Quarto-based academic personal website for a university professor. The site includes bio, publications, teaching, research, students, service activities, and talks.\nThe site is hosted on GitHub Pages and deploys from the docs/ directory (not the typical _site/ output).\n\n\n\n\n\nquarto preview\n\n\n\nquarto render\nThis generates the static site in the docs/ directory (configured in _quarto.yml via output-dir: docs).\n\n\n\nquarto --version\n\n\n\n\n\n\n\n_quarto.yml: Main configuration file defining:\n\nProject type and output directory (docs/)\nNavigation bar structure and links\nHTML format settings (CSS, TOC, header includes)\nWebsite metadata (title, footer)\n\n*.qmd files: Quarto Markdown source files for each page\n\nindex.qmd: Homepage with about section and recent publications listing\nbio.qmd, contact.qmd, teaching.qmd, research.qmd, service.qmd, students.qmd: Content pages\npublications/index.qmd: Publications page with multiple filtered listings\ntalks/index.qmd: Talks/presentations page\nteoria-colas.qmd: Queueing theory course materials (Spanish)\nnews-archive.qmd: Archive of older news items\n\npublications/papers.yml: Single YAML file containing all publications with metadata:\n\nStructured with fields: title, authors, publication, year, type, categories, path\nTypes include: journal, selected_conf, other_conf, book_chapter\nCategories used for filtering (e.g., JCR, Machine Learning, 5G/6G)\n\ndocs/: Output directory for the rendered static site (committed to git for GitHub Pages)\n_site/: Alternative output location (gitignored, not used for deployment)\n\n\n\n\nThe publications are managed through a centralized YAML file (publications/papers.yml) and rendered using Quarto’s listing feature:\n\nSingle source of truth: All papers in publications/papers.yml\nMultiple filtered views:\n\nHomepage shows 5 most recent (max-items: 5)\nPublications page shows separate sections for journals, selected conferences, other conferences, and book chapters\nFiltering by type field in the YAML\n\nCustom styling: Inline CSS in publications/index.qmd for table appearance\n\n\n\n\nThe navbar is defined in _quarto.yml with: - UC3M navy blue background (#002b54) - Dark theme for white text - Left-aligned page links - Right-aligned social/academic profile icons (Google Scholar, GitHub)\n\n\n\n\nstyles.css: Custom CSS for the site\nheader.html: Additional HTML injected into the header (included via _quarto.yml)\n\n\n\n\n\n\n\n\nEdit publications/papers.yml\nAdd entry with required fields: title, authors, publication, year, type, categories, path\nChoose appropriate type: journal, selected_conf, other_conf, or book_chapter\nRun quarto render to rebuild\n\n\n\n\n\nCreate pagename.qmd in root directory\nAdd front matter with title and other metadata\nAdd to navbar in _quarto.yml under website.navbar.left\nRun quarto render\n\n\n\n\n\nEdit index.qmd to update the “Latest News” section\nMove old news items to news-archive.qmd periodically\n\n\n\n\n\nThe site deploys to GitHub Pages from the docs/ directory on the main branch. After making changes:\n\nRun quarto render to build the site\nCommit changes including the updated docs/ directory\nPush to GitHub - changes will be live automatically\n\n\n\n\n\nPDFs: Stored in pdfs/ directory (certificates, awards, etc.)\nImages: Stored in images/ directory\nProfile photo: profile.jpg in root\nBoth pdfs/ and images/ are duplicated in docs/ for the built site"
-  },
-  {
-    "objectID": "CLAUDE.html#project-overview",
-    "href": "CLAUDE.html#project-overview",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "This is a Quarto-based academic personal website for a university professor. The site includes bio, publications, teaching, research, students, service activities, and talks.\nThe site is hosted on GitHub Pages and deploys from the docs/ directory (not the typical _site/ output)."
-  },
-  {
-    "objectID": "CLAUDE.html#build-commands",
-    "href": "CLAUDE.html#build-commands",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "quarto preview\n\n\n\nquarto render\nThis generates the static site in the docs/ directory (configured in _quarto.yml via output-dir: docs).\n\n\n\nquarto --version"
-  },
-  {
-    "objectID": "CLAUDE.html#architecture",
-    "href": "CLAUDE.html#architecture",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "_quarto.yml: Main configuration file defining:\n\nProject type and output directory (docs/)\nNavigation bar structure and links\nHTML format settings (CSS, TOC, header includes)\nWebsite metadata (title, footer)\n\n*.qmd files: Quarto Markdown source files for each page\n\nindex.qmd: Homepage with about section and recent publications listing\nbio.qmd, contact.qmd, teaching.qmd, research.qmd, service.qmd, students.qmd: Content pages\npublications/index.qmd: Publications page with multiple filtered listings\ntalks/index.qmd: Talks/presentations page\nteoria-colas.qmd: Queueing theory course materials (Spanish)\nnews-archive.qmd: Archive of older news items\n\npublications/papers.yml: Single YAML file containing all publications with metadata:\n\nStructured with fields: title, authors, publication, year, type, categories, path\nTypes include: journal, selected_conf, other_conf, book_chapter\nCategories used for filtering (e.g., JCR, Machine Learning, 5G/6G)\n\ndocs/: Output directory for the rendered static site (committed to git for GitHub Pages)\n_site/: Alternative output location (gitignored, not used for deployment)\n\n\n\n\nThe publications are managed through a centralized YAML file (publications/papers.yml) and rendered using Quarto’s listing feature:\n\nSingle source of truth: All papers in publications/papers.yml\nMultiple filtered views:\n\nHomepage shows 5 most recent (max-items: 5)\nPublications page shows separate sections for journals, selected conferences, other conferences, and book chapters\nFiltering by type field in the YAML\n\nCustom styling: Inline CSS in publications/index.qmd for table appearance\n\n\n\n\nThe navbar is defined in _quarto.yml with: - UC3M navy blue background (#002b54) - Dark theme for white text - Left-aligned page links - Right-aligned social/academic profile icons (Google Scholar, GitHub)\n\n\n\n\nstyles.css: Custom CSS for the site\nheader.html: Additional HTML injected into the header (included via _quarto.yml)"
-  },
-  {
-    "objectID": "CLAUDE.html#common-workflows",
-    "href": "CLAUDE.html#common-workflows",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "Edit publications/papers.yml\nAdd entry with required fields: title, authors, publication, year, type, categories, path\nChoose appropriate type: journal, selected_conf, other_conf, or book_chapter\nRun quarto render to rebuild\n\n\n\n\n\nCreate pagename.qmd in root directory\nAdd front matter with title and other metadata\nAdd to navbar in _quarto.yml under website.navbar.left\nRun quarto render\n\n\n\n\n\nEdit index.qmd to update the “Latest News” section\nMove old news items to news-archive.qmd periodically"
-  },
-  {
-    "objectID": "CLAUDE.html#deployment",
-    "href": "CLAUDE.html#deployment",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "The site deploys to GitHub Pages from the docs/ directory on the main branch. After making changes:\n\nRun quarto render to build the site\nCommit changes including the updated docs/ directory\nPush to GitHub - changes will be live automatically"
-  },
-  {
-    "objectID": "CLAUDE.html#file-organization",
-    "href": "CLAUDE.html#file-organization",
-    "title": "CLAUDE.md",
-    "section": "",
-    "text": "PDFs: Stored in pdfs/ directory (certificates, awards, etc.)\nImages: Stored in images/ directory\nProfile photo: profile.jpg in root\nBoth pdfs/ and images/ are duplicated in docs/ for the built site"
-  },
-  {
     "objectID": "teoria-colas.html",
     "href": "teoria-colas.html",
     "title": "Teoría de Colas",
@@ -82,27 +33,6 @@
     "title": "Teoría de Colas",
     "section": "Licencia",
     "text": "Licencia\n\n\nEste obra está bajo una licencia CC BY-NC-SA 4.0: puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales, y distribuyas tus contribuciones bajo la misma licencia."
-  },
-  {
-    "objectID": "students.html",
-    "href": "students.html",
-    "title": "Students",
-    "section": "",
-    "text": "ImportantNote for Prospective Students\n\n\n\nIf you would like to work with me, please follow the application instructions on my Research Page.\nI have the privilege of working with a talented group of students at various stages of their academic careers. Below is a list of my current and former advisees."
-  },
-  {
-    "objectID": "students.html#current-advising",
-    "href": "students.html#current-advising",
-    "title": "Students",
-    "section": "Current Advising",
-    "text": "Current Advising\n\nPhD Students\n\nSvetlana Lukina, PhD in Telematics Engineering\nRomina De Lourdes Rodríguez, PhD in Telematics Engineering\nLucía Cabanillas Rodríguez, PhD in Telematics Engineering (doctorado industrial)\nJuan Manuel Montes López, PhD in Telematics Engineering\n\n\n\nUndergraduate Students\n\n(none at the moment)"
-  },
-  {
-    "objectID": "students.html#past-students",
-    "href": "students.html#past-students",
-    "title": "Students",
-    "section": "Past Students",
-    "text": "Past Students\n\nDoctoral Alumni (PhD)\n\nJesús Pérez Valero (2024-09-25). Premio Extraordinario de Doctorado.\nGinés García Avilés (2021-06-11). Co-supervised with M. Gramaglia. Premio Extraordinario de Doctorado. [link Teseo]\nCarlos Donato Morales (2019-11-07). [link Teseo]\nPablo Salvador (2016-04-08). Premio Extraordinario de Doctorado. [link Teseo]\nAndrés García Saavedra (2013-11-13). Co-supervised with A. Banchs. Premio Extraordinario de Doctorado. [link Teseo]\n\n\n\nMaster’s Alumni (MSc)\n\nJavier Castrejón Torrejón (2024-09-26). Máster Universitario en Métodos Analíticos para Datos Masivos: Big Data. Co-supervised with J.M. Montes López.\nOmar El Kendi (2023-09-27). Master in Connected Industry 4.0.\nAlejandro Quirós González (2023-09-27). Double Master in Telecom. Engineering and Cybersecurity.\nPatricia González Iza (2023-03-09). Master in Connected Industry 4.0.\nMihail Hristov Tsvetkov (2022-09-27). Master in Connected Industry 4.0.\nMario Martínez Gil (2022-09-28). Master in Connected Industry 4.0.\nAnder Martínez López (2022-09-28). Master in Connected Industry 4.0.\nDiego Calonge Cruz (2021-09-22). Master in Connected Industry 4.0.\nClaudia Costa Mazón (2021-03-11). Master in Connected Industry 4.0.\nIñaki Andoni Apaolaza Bombin (2021-03-11). Master in Connected Industry 4.0.\nPedro Rubén González Sánchez (2020-11-04). Master in Cybersecurity.\nJesús Pérez Valero (2020). MSc Telecom. Engineering (UPCT). Co-supervised with J. Vales Alonso.\nIago González Rodríguez (2019-09-25). MSc Telematics Engineering.\nEugenio Miguel Bravo (2019-09-25). MSc Telematics Engineering.\nAlberto Bayo Moya (2019-06-27). MSc in NFV and SDN for 5G Networks.\nGinés García Avilés (2017-09-28). MSc Telematics Engineering.\nAlejandro Blanco Pizarro (2017-09-12). MSc in Multimedia and Comm. Co-supervised with M.P. Sánchez.\nRubén Montoro Terciado (2015-09-21). MSc Telecommunications Engineering.\nVasileios Papadopoulos (2013-07-22). MSc Telematics Engineering.\nGeorgios Z. Papadopoulos (2012-07-11). MSc Telematics Engineering.\nJnanesh V. Bhaganagare (2010). MSc Network and E-Business Centered Computing.\nAndrés García Saavedra (2010). Máster Interuniversitario en Ingeniería Telemática.\nValerio Targon (2009). MSc Telematics Engineering.\n\n\n\nUndergraduate Alumni (BSc)\n\nIsabel Schweim (2024-09-29), co-supervised with Juan M. Montes. Grado en Ingeniería Telemática.\nMarcos Martínez Manzano (2024-09-24). Doble Grado en Ing. Informática y ADE.\nDavid Colomino Murillo (2023-07-13). Grado en Ingeniería Telemática.\nPaula Capel Silveiro (2023-07-13). Grado en Ingeniería de Sonido e Imagen.\nPablo Gómez González (2023-07-11). Grado en Ingeniería Informática.\nJuan Lobato Camacho (2023-07-05). Doble Grado en Ing. Informática y ADE.\nIsmael Saleh Rabbu (2021-09-27). Grado en Ingeniería Telemática.\nDaniel Martín Cruz (2021-07-15). Grado en Ingeniería Telemática.\nFrancisco Javier Vicente Laso (2020-09-17). Grado en Ingeniería Telemática.\nSandra Lozano Sánchez (2020-07-23). Grado en Ingeniería Telemática.\nMiguel Serrano Armero (2020-07-17). Grado en Ingeniería de Sistemas Audiovisuales.\nAntonio de Padua Díaz Martínez (2020-07-17). Grado en Ingeniería Informática.\nÁlvaro Alfaro Navarro (2020-07-16). Grado en Ingeniería de Sistemas Audiovisuales.\nAntonio Honorato de la Peña (2020-07-15). Grado en Ingeniería Telemática.\nAlejandro García Martín (2019-03-07). Tutor.\nMiguel Rodríguez Ortega (2017-03-16). Grado en Ingeniería Telemática.\nGinés García Avilés (2016-02-24). Univ. Murcia.\nLuca Cominardi (2013). Erasmus Training Programme (2012-09-01 – 2013-03-01).\nFrancisco Ramos Santos (2009-07-24). PFC I.T.T. Sonido e Imagen.\nMiguel A. Rodelas Delgado (2007-10-02). PFC I.T.T. Sistemas Telecomunicación.\nVíctor J. García Mayoralas (2005-11-18). PFC Ing. Telecomunicación.\n\n\nCo-supervised with Carlos J. Bernardos\n\nJorge Saucedo Pavón (2018-10-04). Tutor.\nGuillermo Vázquez Sanchez (2018-07-11). Tutor.\nMargarita Albendea Albaladejo (2018-03-05). Tutor.\nRodrigo Mompó Redoli (2018-03-05).\nVicente Gaitán Garrido (2017-10-18). Tutor.\nJavier Bautista Ramos (2017-10-18).\nCristian Arribas Gonzalez (2017-10-02).\nDiego Sierra Ordóñez (2016-07-14).\nSergio González Díaz (2015-07-10).\nSebastián Álvarez Méndez (2015-10-16).\nDiego Lucero Gallego (2015-07-10). Tutor.\nMario Rodríguez Blanco (2015-03-09). Tutor.\nEnrique Herreros Jiménez (2014-07-10). Tutor.\nCarlos Donato Morales (2014-07-08).\nDiego Grande Benito (2013-09-24). Tutor.\nJavier de Benito Ruiz (2013-09-24). Tutor.\nRubén Montoro Terciado (2013-07-10). Tutor.\nJosé María Montes Yuste (2013-07-10). Tutor.\nElena López Orgaz (2012-10-08). Tutor.\nMiriam Marciel Noguera (2012-09-27).\nGuillermo Fernández Gutiérrez (2012-07-10). Tutor.\n\n\n\nInternships\n\nDidier Gamiette, June - August 2026\nEmmanuel Mera, June - July 2023."
   },
   {
     "objectID": "talks/index.html",
@@ -152,13 +82,6 @@
     "title": "Talks, Tutorials & Seminars",
     "section": "Pre-2019 (Selected)",
     "text": "Pre-2019 (Selected)\n\nA Primer on 5G Network Slicing: Concepts, Algorithms, and Practice Tutorial, IEEE CAMAD 2018, Barcelona, 2018-09-19 [Slides]\nExperimental QoE evaluation of multicast video delivery over IEEE 802.11aa WLANs University of Edinburgh, 2017-09-28 | Università degli Studi di Brescia, 2017-05-02 [Slides]\nControl theoretic optimization of 802.11 WLANs: From theory to practice Politecnico di Milano, Milano, 2016-06-23 [Slides]\nFair and Efficient Operation of Virtualized Dense 802.11 WLANs: Challenges and Enablers Huawei Technologies, Paris, 2015-06-30 [Slides]\nControl theoretic optimization of 802.11 WLANs: Design, implementation and experimental evaluation Trinity College Dublin, 2015-06-10 [Slides]\nGreening Wireless Communications: A Top-Down Overview University of Edinburgh, 2014-03-07 [Slides]\nGreening (Heterogeneous) Wireless Networks: Overview and Future Directions Universidad Pompeu Fabra, Barcelona, 2014-02-27"
-  },
-  {
-    "objectID": "news-archive.html",
-    "href": "news-archive.html",
-    "title": "News Archive",
-    "section": "",
-    "text": "[2026-07-01] PAISES-6G project started on June 1st, kick-off meeting in Madrid during June 10-11.\n[2025-12-15] Jesús Pérez-Valero, Premio Extraordinario de Doctorado UC3M, link al PDF\n[2025-05-15] TPC member IEEE INFOCOM 2026\n[2025-02-27] Cese como Director del Departamento de Ingeniería Telemática, link al PDF\n[2025-01-20] Nombrado Subdirector de Infraestructuras, Sostenibilidad y Digitalización de la Escuela Politécnica Superior, link al PDF"
   },
   {
     "objectID": "service.html",
@@ -217,76 +140,6 @@
     "text": "Evaluation Committees\n\nPanel de expertos: Evaluación de solicitudes de proyectos de I+D+i (Retos y Excelencia), convocatoria TEC2016.\nComisión de selección: Área de Tecnologías Electrónica y de las Comunicaciones (TEC), subprograma de Tecnología de Comunicaciones (TMC). Vocal (mayo 2012)."
   },
   {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "I have been involved in telecommunications and networking education since 2002, covering undergraduate and graduate levels."
-  },
-  {
-    "objectID": "teaching.html#current-courses",
-    "href": "teaching.html#current-courses",
-    "title": "Teaching",
-    "section": "Current Courses",
-    "text": "Current Courses\n\n\n\n\n\n\n\n\n\nCourse Name\nProgram\nRole\nYears\n\n\n\n\nArquitectura de redes de acceso y medio compartido\n2º Grado en Ing. de Comunicaciones Móviles y Espaciales / Telemática\nCoordinator\n21/22, 22/23, 23/24, 24/25, 25/26\n\n\nRedes Inalámbricas y 5G\nMáster en Industria Conectada 4.0\nCoordinator\n19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26\n\n\nRedes y protocolos de comunicación\nGrado en Ingeniería Robótica\nCoordinator\n24/25, 25/26"
-  },
-  {
-    "objectID": "teaching.html#past-lectures",
-    "href": "teaching.html#past-lectures",
-    "title": "Teaching",
-    "section": "Past Lectures",
-    "text": "Past Lectures\n\nUndergraduate Level (Engineering Degrees)\n\n\n\n\n\n\n\n\n\nCourse Name\nProgram\nRole\nYears\n\n\n\n\nTeoría de Redes\n2º Grado en Ing. Telemática\nLecturer / Coord.\n09/10 to 13/14 (Coord), 14/15 (Coord), 15/16 to 18/19 (Coord), 19/20 (Coord), 20/21 to 24/25\n\n\nRedes Inalámbricas y Móviles\nOptativa Grado Ing. Sonido e Imagen / Tec. Telecom\nLecturer / Coord.\n19/20, 20/21\n\n\nTransmisión de Datos\n3º Ing. Telecomunicación\nLecturer / Coord.\n02/03 to 06/07, 07/08 (C), 08/09 (C)\n\n\nRedes y Servicios de Comunicaciones I\n2º Ing. Téc. Telecom. - Sistemas\nLecturer\n02/03 to 07/08\n\n\nRedes y Servicios de Comunicaciones II\n3º Ing. Téc. Telecom. - Sistemas\nLecturer / Coord.\n06/07, 07/08 (C), 08/09 (C)\n\n\nRedes y Servicios de Comunicaciones\n2º Ing. Téc. Telecom. - Telemática\nLecturer / Coord.\n03/04 to 05/06, 06/07 (C), 07/08 (C)\n\n\nIngeniería de Servicios\n5º Ing. Telecomunicación\nLecturer\n07/08\n\n\n\n\n\nGraduate Level (M.Sc. in Telematics Engineering)\n\n\n\n\n\n\n\n\nCourse Name\nRole\nYears\n\n\n\n\nSimulation of Networks and Telematics Apps\nCoordinator\n12/13 (C), 14/15 to 20/21 (C)\n\n\nWireless Communications\nLecturer / Coord.\n14/15 (C), 15/16 to 19/20\n\n\nPerformance Evaluation of Networks\nCoordinator\n12/13 (C), 14/15 (C), 15/16 (C), 16/17, 18/19 (C)\n\n\nInternet Measurement\nLecturer / Coord.\n13/14 (C), 14/15 to 16/17, 17/18 (C)\n\n\nMobile Systems Communications\nCoordinator\n07/08 (C), 08/09, 10/11 (C), 11/12 (C)"
-  },
-  {
-    "objectID": "teaching.html#mentoring-supervision",
-    "href": "teaching.html#mentoring-supervision",
-    "title": "Teaching",
-    "section": "Mentoring & Supervision",
-    "text": "Mentoring & Supervision\nI am always interested in supervising motivated students for their Final Degree Project (TFG) or Master’s Thesis (TFM). Current topics of interest include:\n\nExperimental 5G/6G: Working with Open RAN and software-defined radio stacks.\nMachine Learning for Networking: Resource orchestration and traffic modeling.\nSustainability: Energy-efficient MAC protocols and virtualization.\n\n\n\n\n\n\n\nImportantNote for Prospective Students\n\n\n\nIf you would like to work with me, please follow the application instructions on my Research Page."
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "My research focuses on the design, analysis, and performance evaluation of wireless communication systems. By bridging the gap between Control Theory, Machine Learning, and Experimental Networking, I aim to build more efficient, resilient, and energy-aware architectures for 5G, 6G, and beyond.\n\n\n\nInvestigating the cloudification of the RAN. We focus on resource allocation using DRL and exploring Serverless Networking (FaaS) to improve mobile core resiliency.\n\n\n\nDeveloping Digital Twins for network performance and security. We also investigate privacy-preserving mobility models and MAC de-anonymization.\n\n\n\nMathematical modeling and experimental validation of IEEE 802.11 evolution and Network Slicing mechanisms to meet diverse SLAs."
-  },
-  {
-    "objectID": "research.html#research-vision",
-    "href": "research.html#research-vision",
-    "title": "Research",
-    "section": "",
-    "text": "My research focuses on the design, analysis, and performance evaluation of wireless communication systems. By bridging the gap between Control Theory, Machine Learning, and Experimental Networking, I aim to build more efficient, resilient, and energy-aware architectures for 5G, 6G, and beyond.\n\n\n\nInvestigating the cloudification of the RAN. We focus on resource allocation using DRL and exploring Serverless Networking (FaaS) to improve mobile core resiliency.\n\n\n\nDeveloping Digital Twins for network performance and security. We also investigate privacy-preserving mobility models and MAC de-anonymization.\n\n\n\nMathematical modeling and experimental validation of IEEE 802.11 evolution and Network Slicing mechanisms to meet diverse SLAs."
-  },
-  {
-    "objectID": "research.html#active-research-lines",
-    "href": "research.html#active-research-lines",
-    "title": "Research",
-    "section": "Active Research Lines",
-    "text": "Active Research Lines\n\nNetwork Intelligence & 6G\nWe are moving towards AI-native architectures where network functions are optimized by “intelligence.”. Focus: Balancing the performance gain of AI with the reliability constraints of telco infrastructure.\n\n\nSustainable and Energy-Aware Systems\nBuilding on my long-standing work in energy consumption anatomy, we currently research: Energy-Aware NFV: Scaling network functions under reliability and power constraints, and URLLC for V2N: Sustainable provision of ultra-reliable low-latency services.\n\n\nNetwork Privacy and Security\nUsing ML to identify vulnerabilities in current protocols, Applying Explainable AI (XAI) to understand behavior-based access control and de-anonymization of random MAC addresses."
-  },
-  {
-    "objectID": "research.html#funded-projects",
-    "href": "research.html#funded-projects",
-    "title": "Research",
-    "section": "Funded Projects",
-    "text": "Funded Projects\n\nCurrent proyects\n\n\n\nProject\nRole\nDuration\nFocus\n\n\n\n\nPAISES-6G (EU)\nCoordinator\n06/26 + 36 m\nAI-enhanced Secure Services\n\n\nAMAZING-6G (EU)\nPrincipal Investigator\n01/25 + 30 m\nAI-native architectures for 6G\n\n\niTrust6G (EU)\nPrincipal Investigator\n01/24 + 30 m\nNetwork Intelligence for 6G\n\n\nTUCAN6-CM (Reg.)\nPrincipal Investigator\n01/24 + 30 m\nNetwork Intelligence for 6G\n\n\n\n\n\nPast projects\n\n\n\n\n\n\n\n\n\nProject\nRole\nYears\nFocus\n\n\n\n\n6G-DATADRIVEN\nPrincipal Investigator\n2022-2025\nAI-native architectures for 6G\n\n\nDAEMON\nInvestigator\n2021-2024\nNetwork Intelligence for 6G\n\n\nSEARCHLIGHT\nInvestigator\n2023-2026\nHigh-visibility networking"
-  },
-  {
-    "objectID": "research.html#opportunities",
-    "href": "research.html#opportunities",
-    "title": "Research",
-    "section": "Opportunities",
-    "text": "Opportunities\n\n\n\n\n\n\nTipJoin the Lab\n\n\n\nI’m always looking for motivated PhD students interested in wireless networking and/or AI. I don’t currently have postdoc openings, unless you are an exceptional candidate (e.g., with publications in CORE A* conferences such as ACM MobiCom, ACM SIGCOMM or IEEE INFOCOM, or in JCR Q1 journals such as IEEE/ACM Transactions on Networking or IEEE Transactions on Mobile Computing).\nIf you are interested in joining my research group, please send me your CV and a brief statement of interest. To ensure your email is processed, you must use the following subject line format (replacing the bracketed text with my office number found on this site):\n\nSubject: [Application] - [Office Number] - [Your Full Name]\n\nApplications that do not follow this format or omit the office number will be deprioritized.\n\n\n\nExplore my latest Publications →"
-  },
-  {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact Information",
-    "section": "",
-    "text": "Phone\nExtension: 8347\n\n\nLocation\nOffice: 4.1.C08\nBuilding: Torres Quevedo (Building 4)\nCampus: Leganés, Madrid\n\n\nMap\n\n\n\n\n\n\nPostal Address\nUniversidad Carlos III de Madrid\nAvenida de la Universidad, 30\n28911 Leganés, Madrid (Spain)\nEmail: pablo [arroba] it.uc3m.es\n(Please replace [arroba] with @)"
-  },
-  {
     "objectID": "publications/index.html",
     "href": "publications/index.html",
     "title": "Publications",
@@ -320,6 +173,48 @@
     "title": "Publications",
     "section": "Book Chapters",
     "text": "Book Chapters\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        authors\n      \n      \n        publication\n      \n      \n        year\n      \n    \n  \n\n\n\n\n\n\nyear\n\n\n\nTitle\n\n\n\nauthors\n\n\n\npublication\n\n\n\n\n\n\n\n\n2018\n\n\nImplementation of Hardware and Software Platforms\n\n\nC. Y. Chang, D. Sabella, D. Garcia-Roger, D. Ferling, F. Tillman, G. M. Dell’Aera, L. G. Baltar, M. Farber, M. Payaro, D. Nikaein, P. Serrano, R. Knopp, S. Roger, S. Maryrargue, T. Rautio\n\n\n5G System Design: Architectural and Functional Considerations and Long Term Research, John Wiley and Sons\n\n\n\n\n\n\n2011\n\n\nTowards Carrier-Grade Quality in Heterogeneous Wireless Mesh Networks\n\n\nJ. Lessmann, P. Loureiro, J. Fitzpatrick, P. Serrano, A. Banchs\n\n\nWireless Multi-Access Environments and Quality of Service Provisioning: Solutions and Applications, IGI Global\n\n\n\n\n\n\n2008\n\n\nAnalysis and Configuration of IEEE 802.11e\n\n\nA. Banchs, P. Serrano\n\n\nMedium Access Control in Wireless Networks, Nova Science Publishers\n\n\n\n\n\n\n2007\n\n\nApplications and Configuration of 802.11e Wireless LANs\n\n\nA. Banchs, P. Serrano\n\n\nProgress in Wireless Communications Research, Nova Science Publishers\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "news-archive.html",
+    "href": "news-archive.html",
+    "title": "News Archive",
+    "section": "",
+    "text": "[2026-07-01] PAISES-6G project started on June 1st, kick-off meeting in Madrid during June 10-11.\n[2025-12-15] Jesús Pérez-Valero, Premio Extraordinario de Doctorado UC3M, link al PDF\n[2025-05-15] TPC member IEEE INFOCOM 2026\n[2025-02-27] Cese como Director del Departamento de Ingeniería Telemática, link al PDF\n[2025-01-20] Nombrado Subdirector de Infraestructuras, Sostenibilidad y Digitalización de la Escuela Politécnica Superior, link al PDF"
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact Information",
+    "section": "",
+    "text": "Phone\nExtension: 8347\n\n\nLocation\nOffice: 4.1.C08\nBuilding: Torres Quevedo (Building 4)\nCampus: Leganés, Madrid\n\n\nMap\n\n\n\n\n\n\nPostal Address\nUniversidad Carlos III de Madrid\nAvenida de la Universidad, 30\n28911 Leganés, Madrid (Spain)\nEmail: pablo [arroba] it.uc3m.es\n(Please replace [arroba] with @)"
+  },
+  {
+    "objectID": "bio.html",
+    "href": "bio.html",
+    "title": "Bio",
+    "section": "",
+    "text": "Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School. He currently serves as Deputy Director of Institute IMDEA Networks.\nWith over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters, Elsevier Computer Networks, IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.\nHis research leadership includes serving as Principal Investigator for 8 projects and 8 research contracts, with additional participation in over 40 national and international initiatives. His work has influenced industry standards, including contributions to the IETF, IEEE 802.11, and ETSI MEC, and he holds a patent for energy-saving 802.11 interfaces.\nA Senior Member of the IEEE, Professor Serrano has held prestigious visiting positions at UMass Amherst, the University of Edinburgh, and Trinity College Dublin, supported by competitive grants such as the Salvador de Madariaga. His research, and that of his students, has been recognized with several Best Paper and Best Ph.D. Thesis awards."
+  },
+  {
+    "objectID": "bio.html#short-bio",
+    "href": "bio.html#short-bio",
+    "title": "Bio",
+    "section": "",
+    "text": "Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School. He currently serves as Deputy Director of Institute IMDEA Networks.\nWith over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters, Elsevier Computer Networks, IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.\nHis research leadership includes serving as Principal Investigator for 8 projects and 8 research contracts, with additional participation in over 40 national and international initiatives. His work has influenced industry standards, including contributions to the IETF, IEEE 802.11, and ETSI MEC, and he holds a patent for energy-saving 802.11 interfaces.\nA Senior Member of the IEEE, Professor Serrano has held prestigious visiting positions at UMass Amherst, the University of Edinburgh, and Trinity College Dublin, supported by competitive grants such as the Salvador de Madariaga. His research, and that of his students, has been recognized with several Best Paper and Best Ph.D. Thesis awards."
+  },
+  {
+    "objectID": "bio.html#visiting-positions",
+    "href": "bio.html#visiting-positions",
+    "title": "Bio",
+    "section": "Visiting Positions",
+    "text": "Visiting Positions\n\n[October 2025] Advanced Networking Systems, Universita degli Studi di Brescia (1.5 weeks)\n[May 2023] Dip. Ing. Informazione, Universita di Pisa (1.5 weeks)\n[December 2022] Advanced Networking Systems, Universita degli Studi di Brescia (2 weeks)\n[October - November 2020] Networking Group at the University of Rome Tor Vergata under a UC3M researcher mobility grant\n[July - September 2017] School of Informatics at the University of Edinburgh under a Salvador de Madariaga grant\n[May 2016] Advanced Networking Systems, Universita degli Studi di Brescia\n[June 2015] School of Computer Science and Statistics at Trinity College Dublin\n[September 2013 - March 2014] Telefónica Research Center in Barcelona\n[August 2007 - February 2008] Computer Network Research Group at Univ. of Massachusetts Amherst under a José Castillejo grant"
+  },
+  {
+    "objectID": "bio.html#awards-highlights",
+    "href": "bio.html#awards-highlights",
+    "title": "Bio",
+    "section": "Awards & Highlights",
+    "text": "Awards & Highlights\n\n[2026-09-16] The paper srsLTE: An Open-Source Platform for LTE Evolution and Experimentation has been selected for the WiNTECH 2026 Test-of-Time Award.\n[2025-12-15] Outstanding Thesis Award in Telematic Engineering (2023/24) for Jesús Pérez Valero, PDF link\n[2022-02-17] Distinguished Member of the 2022 INFOCOM Technical Program Commitee, PDF link\n[2021-12-02] Outstanding Thesis Award in Telematic Engineering (2015/16) for Ginés García Avilés, web link\n[2021-05-04] UC3M Excellence Award 2021 in the cathegory of Young Research Excellence Awards 2021, PDF link\n[2021-02-17] LanguageCert Level 2 Certificate in ESOL International (Listening, Reading, Writing) (Expert C1): high pass, PDF link\n[2020-06-10] Evaluación “Excelente+” en el programa DOCENTIA-UC3M en la convocatoria 2019-2020, PDF link\n[2020-01-30] Distinguished Member of the 2020 INFOCOM Technical Program Commitee, PDF link\n[2020-05-11] UC3M Excellence Award 2019 in the cathegory of Young Research Excellence Awards 2019, PDF link\n[2018-07-06] The paper Fair Coexistence of Scheduled and Random Access Wireless Networks: Unlicensed LTE/WiFi among the 50 most popular in IEEE/ACM Transactions on Networking for the 5th month in a row!\n[2016-12-13] Outstanding Thesis Award in Telematic Engineering (2015/16) for Pablo Salvador, web link\n[2016-10-03] ACM WiNTECH 2016 Best Paper Award for srsLTE: An Open-Source Platform for LTE Evolution and Experimentation\n[2015-09-29] Elevated to IEEE Senior Member, email\n[2014-11-28] Outstanding Thesis Award in Telematic Engineering (2013/14) for Andrés García-Saavedra, web link\n[2009-01-20] Outstanding Thesis Award in Telematic Engineering (2007/08), web link\n[2007-09-17] Jitel 2007 AT4 Wireless Best Paper Award, PDF link"
   },
   {
     "objectID": "index.html",
@@ -371,31 +266,87 @@
     "text": "Licencia\n\nEste obra está bajo una licencia de CC Reconocimiento-NoComercial-CompartirIgual 4.0."
   },
   {
-    "objectID": "bio.html",
-    "href": "bio.html",
-    "title": "Bio",
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
     "section": "",
-    "text": "Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School. He currently serves as Deputy Director of Institute IMDEA Networks.\nWith over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters, Elsevier Computer Networks, IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.\nHis research leadership includes serving as Principal Investigator for 8 projects and 8 research contracts, with additional participation in over 40 national and international initiatives. His work has influenced industry standards, including contributions to the IETF, IEEE 802.11, and ETSI MEC, and he holds a patent for energy-saving 802.11 interfaces.\nA Senior Member of the IEEE, Professor Serrano has held prestigious visiting positions at UMass Amherst, the University of Edinburgh, and Trinity College Dublin, supported by competitive grants such as the Salvador de Madariaga. His research, and that of his students, has been recognized with several Best Paper and Best Ph.D. Thesis awards."
+    "text": "My research focuses on the design, analysis, and performance evaluation of wireless communication systems. By bridging the gap between Control Theory, Machine Learning, and Experimental Networking, I aim to build more efficient, resilient, and energy-aware architectures for 5G, 6G, and beyond.\n\n\n\nInvestigating the cloudification of the RAN. We focus on resource allocation using DRL and exploring Serverless Networking (FaaS) to improve mobile core resiliency.\n\n\n\nDeveloping Digital Twins for network performance and security. We also investigate privacy-preserving mobility models and MAC de-anonymization.\n\n\n\nMathematical modeling and experimental validation of IEEE 802.11 evolution and Network Slicing mechanisms to meet diverse SLAs."
   },
   {
-    "objectID": "bio.html#short-bio",
-    "href": "bio.html#short-bio",
-    "title": "Bio",
+    "objectID": "research.html#research-vision",
+    "href": "research.html#research-vision",
+    "title": "Research",
     "section": "",
-    "text": "Pablo Serrano received his M.Sc. and Ph.D. degrees in Telecommunications Engineering from Universidad Carlos III de Madrid (UC3M) in 2002 and 2006, respectively. He joined the UC3M Telematics Engineering Department in 2002, where he is currently a Full Professor. Throughout his tenure, he has held numerous leadership roles, including Director of the Department, Director of the Master’s in Connected Industry 4.0, and Deputy Director for Infrastructure, Digitalization, and Sustainability at the Polytechnic School. He currently serves as Deputy Director of Institute IMDEA Networks.\nWith over 100 peer-reviewed publications in flagship venues such as IEEE/ACM Transactions on Networking, IEEE INFOCOM, and IEEE Transactions on Mobile Computing, Professor Serrano is a recognized expert in wireless network analysis and protocol design. He has served on the TPC for conferences like IEEE INFOCOM and Globecom, and held editorial roles for IEEE Communications Letters, Elsevier Computer Networks, IEEE Transactions on Mobile Computing, Elsevier Computer Communications, and Oxford’s The Computer Journal.\nHis research leadership includes serving as Principal Investigator for 8 projects and 8 research contracts, with additional participation in over 40 national and international initiatives. His work has influenced industry standards, including contributions to the IETF, IEEE 802.11, and ETSI MEC, and he holds a patent for energy-saving 802.11 interfaces.\nA Senior Member of the IEEE, Professor Serrano has held prestigious visiting positions at UMass Amherst, the University of Edinburgh, and Trinity College Dublin, supported by competitive grants such as the Salvador de Madariaga. His research, and that of his students, has been recognized with several Best Paper and Best Ph.D. Thesis awards."
+    "text": "My research focuses on the design, analysis, and performance evaluation of wireless communication systems. By bridging the gap between Control Theory, Machine Learning, and Experimental Networking, I aim to build more efficient, resilient, and energy-aware architectures for 5G, 6G, and beyond.\n\n\n\nInvestigating the cloudification of the RAN. We focus on resource allocation using DRL and exploring Serverless Networking (FaaS) to improve mobile core resiliency.\n\n\n\nDeveloping Digital Twins for network performance and security. We also investigate privacy-preserving mobility models and MAC de-anonymization.\n\n\n\nMathematical modeling and experimental validation of IEEE 802.11 evolution and Network Slicing mechanisms to meet diverse SLAs."
   },
   {
-    "objectID": "bio.html#visiting-positions",
-    "href": "bio.html#visiting-positions",
-    "title": "Bio",
-    "section": "Visiting Positions",
-    "text": "Visiting Positions\n\n[October 2025] Advanced Networking Systems, Universita degli Studi di Brescia (1.5 weeks)\n[May 2023] Dip. Ing. Informazione, Universita di Pisa (1.5 weeks)\n[December 2022] Advanced Networking Systems, Universita degli Studi di Brescia (2 weeks)\n[October - November 2020] Networking Group at the University of Rome Tor Vergata under a UC3M researcher mobility grant\n[July - September 2017] School of Informatics at the University of Edinburgh under a Salvador de Madariaga grant\n[May 2016] Advanced Networking Systems, Universita degli Studi di Brescia\n[June 2015] School of Computer Science and Statistics at Trinity College Dublin\n[September 2013 - March 2014] Telefónica Research Center in Barcelona\n[August 2007 - February 2008] Computer Network Research Group at Univ. of Massachusetts Amherst under a José Castillejo grant"
+    "objectID": "research.html#active-research-lines",
+    "href": "research.html#active-research-lines",
+    "title": "Research",
+    "section": "Active Research Lines",
+    "text": "Active Research Lines\n\nNetwork Intelligence & 6G\nWe are moving towards AI-native architectures where network functions are optimized by “intelligence.”. Focus: Balancing the performance gain of AI with the reliability constraints of telco infrastructure.\n\n\nSustainable and Energy-Aware Systems\nBuilding on my long-standing work in energy consumption anatomy, we currently research: Energy-Aware NFV: Scaling network functions under reliability and power constraints, and URLLC for V2N: Sustainable provision of ultra-reliable low-latency services.\n\n\nNetwork Privacy and Security\nUsing ML to identify vulnerabilities in current protocols, Applying Explainable AI (XAI) to understand behavior-based access control and de-anonymization of random MAC addresses."
   },
   {
-    "objectID": "bio.html#awards-highlights",
-    "href": "bio.html#awards-highlights",
-    "title": "Bio",
-    "section": "Awards & Highlights",
-    "text": "Awards & Highlights\n\n[2026-09-16] The paper srsLTE: An Open-Source Platform for LTE Evolution and Experimentation has been selected for the WiNTECH 2026 Test-of-Time Award.\n[2025-12-15] Outstanding Thesis Award in Telematic Engineering (2023/24) for Jesús Pérez Valero, PDF link\n[2022-02-17] Distinguished Member of the 2022 INFOCOM Technical Program Commitee, PDF link\n[2021-12-02] Outstanding Thesis Award in Telematic Engineering (2015/16) for Ginés García Avilés, web link\n[2021-05-04] UC3M Excellence Award 2021 in the cathegory of Young Research Excellence Awards 2021, PDF link\n[2021-02-17] LanguageCert Level 2 Certificate in ESOL International (Listening, Reading, Writing) (Expert C1): high pass, PDF link\n[2020-06-10] Evaluación “Excelente+” en el programa DOCENTIA-UC3M en la convocatoria 2019-2020, PDF link\n[2020-01-30] Distinguished Member of the 2020 INFOCOM Technical Program Commitee, PDF link\n[2020-05-11] UC3M Excellence Award 2019 in the cathegory of Young Research Excellence Awards 2019, PDF link\n[2018-07-06] The paper Fair Coexistence of Scheduled and Random Access Wireless Networks: Unlicensed LTE/WiFi among the 50 most popular in IEEE/ACM Transactions on Networking for the 5th month in a row!\n[2016-12-13] Outstanding Thesis Award in Telematic Engineering (2015/16) for Pablo Salvador, web link\n[2016-10-03] ACM WiNTECH 2016 Best Paper Award for srsLTE: An Open-Source Platform for LTE Evolution and Experimentation\n[2015-09-29] Elevated to IEEE Senior Member, email\n[2014-11-28] Outstanding Thesis Award in Telematic Engineering (2013/14) for Andrés García-Saavedra, web link\n[2009-01-20] Outstanding Thesis Award in Telematic Engineering (2007/08), web link\n[2007-09-17] Jitel 2007 AT4 Wireless Best Paper Award, PDF link"
+    "objectID": "research.html#funded-projects",
+    "href": "research.html#funded-projects",
+    "title": "Research",
+    "section": "Funded Projects",
+    "text": "Funded Projects\n\nCurrent proyects\n\n\n\nProject\nRole\nDuration\nFocus\n\n\n\n\nPAISES-6G (EU)\nCoordinator\n06/26 + 36 m\nAI-enhanced Secure Services\n\n\nAMAZING-6G (EU)\nPrincipal Investigator\n01/25 + 30 m\nAI-native architectures for 6G\n\n\niTrust6G (EU)\nPrincipal Investigator\n01/24 + 30 m\nNetwork Intelligence for 6G\n\n\nTUCAN6-CM (Reg.)\nPrincipal Investigator\n01/24 + 30 m\nNetwork Intelligence for 6G\n\n\n\n\n\nPast projects\n\n\n\n\n\n\n\n\n\nProject\nRole\nYears\nFocus\n\n\n\n\n6G-DATADRIVEN\nPrincipal Investigator\n2022-2025\nAI-native architectures for 6G\n\n\nDAEMON\nInvestigator\n2021-2024\nNetwork Intelligence for 6G\n\n\nSEARCHLIGHT\nInvestigator\n2023-2026\nHigh-visibility networking"
+  },
+  {
+    "objectID": "research.html#opportunities",
+    "href": "research.html#opportunities",
+    "title": "Research",
+    "section": "Opportunities",
+    "text": "Opportunities\n\n\n\n\n\n\nTipJoin the Lab\n\n\n\nI’m always looking for motivated PhD students interested in wireless networking and/or AI. I don’t currently have postdoc openings, unless you are an exceptional candidate (e.g., with publications in CORE A* conferences such as ACM MobiCom, ACM SIGCOMM or IEEE INFOCOM, or in JCR Q1 journals such as IEEE/ACM Transactions on Networking or IEEE Transactions on Mobile Computing).\nIf you are interested in joining my research group, please send me your CV and a brief statement of interest. To ensure your email is processed, you must use the following subject line format (replacing the bracketed text with my office number found on this site):\n\nSubject: [Application] - [Office Number] - [Your Full Name]\n\nApplications that do not follow this format or omit the office number will be deprioritized.\n\n\n\nExplore my latest Publications →"
+  },
+  {
+    "objectID": "students.html",
+    "href": "students.html",
+    "title": "Students",
+    "section": "",
+    "text": "ImportantNote for Prospective Students\n\n\n\nIf you would like to work with me, please follow the application instructions on my Research Page.\nI have the privilege of working with a talented group of students at various stages of their academic careers. Below is a list of my current and former advisees."
+  },
+  {
+    "objectID": "students.html#current-advising",
+    "href": "students.html#current-advising",
+    "title": "Students",
+    "section": "Current Advising",
+    "text": "Current Advising\n\nPhD Students\n\nSvetlana Lukina, PhD in Telematics Engineering\nRomina De Lourdes Rodríguez, PhD in Telematics Engineering\nLucía Cabanillas Rodríguez, PhD in Telematics Engineering (doctorado industrial)\nJuan Manuel Montes López, PhD in Telematics Engineering\n\n\n\nUndergraduate Students\n\n(none at the moment)"
+  },
+  {
+    "objectID": "students.html#past-students",
+    "href": "students.html#past-students",
+    "title": "Students",
+    "section": "Past Students",
+    "text": "Past Students\n\nDoctoral Alumni (PhD)\n\nJesús Pérez Valero (2024-09-25). Premio Extraordinario de Doctorado.\nGinés García Avilés (2021-06-11). Co-supervised with M. Gramaglia. Premio Extraordinario de Doctorado. [link Teseo]\nCarlos Donato Morales (2019-11-07). [link Teseo]\nPablo Salvador (2016-04-08). Premio Extraordinario de Doctorado. [link Teseo]\nAndrés García Saavedra (2013-11-13). Co-supervised with A. Banchs. Premio Extraordinario de Doctorado. [link Teseo]\n\n\n\nMaster’s Alumni (MSc)\n\nJavier Castrejón Torrejón (2024-09-26). Máster Universitario en Métodos Analíticos para Datos Masivos: Big Data. Co-supervised with J.M. Montes López.\nOmar El Kendi (2023-09-27). Master in Connected Industry 4.0.\nAlejandro Quirós González (2023-09-27). Double Master in Telecom. Engineering and Cybersecurity.\nPatricia González Iza (2023-03-09). Master in Connected Industry 4.0.\nMihail Hristov Tsvetkov (2022-09-27). Master in Connected Industry 4.0.\nMario Martínez Gil (2022-09-28). Master in Connected Industry 4.0.\nAnder Martínez López (2022-09-28). Master in Connected Industry 4.0.\nDiego Calonge Cruz (2021-09-22). Master in Connected Industry 4.0.\nClaudia Costa Mazón (2021-03-11). Master in Connected Industry 4.0.\nIñaki Andoni Apaolaza Bombin (2021-03-11). Master in Connected Industry 4.0.\nPedro Rubén González Sánchez (2020-11-04). Master in Cybersecurity.\nJesús Pérez Valero (2020). MSc Telecom. Engineering (UPCT). Co-supervised with J. Vales Alonso.\nIago González Rodríguez (2019-09-25). MSc Telematics Engineering.\nEugenio Miguel Bravo (2019-09-25). MSc Telematics Engineering.\nAlberto Bayo Moya (2019-06-27). MSc in NFV and SDN for 5G Networks.\nGinés García Avilés (2017-09-28). MSc Telematics Engineering.\nAlejandro Blanco Pizarro (2017-09-12). MSc in Multimedia and Comm. Co-supervised with M.P. Sánchez.\nRubén Montoro Terciado (2015-09-21). MSc Telecommunications Engineering.\nVasileios Papadopoulos (2013-07-22). MSc Telematics Engineering.\nGeorgios Z. Papadopoulos (2012-07-11). MSc Telematics Engineering.\nJnanesh V. Bhaganagare (2010). MSc Network and E-Business Centered Computing.\nAndrés García Saavedra (2010). Máster Interuniversitario en Ingeniería Telemática.\nValerio Targon (2009). MSc Telematics Engineering.\n\n\n\nUndergraduate Alumni (BSc)\n\nIsabel Schweim (2024-09-29), co-supervised with Juan M. Montes. Grado en Ingeniería Telemática.\nMarcos Martínez Manzano (2024-09-24). Doble Grado en Ing. Informática y ADE.\nDavid Colomino Murillo (2023-07-13). Grado en Ingeniería Telemática.\nPaula Capel Silveiro (2023-07-13). Grado en Ingeniería de Sonido e Imagen.\nPablo Gómez González (2023-07-11). Grado en Ingeniería Informática.\nJuan Lobato Camacho (2023-07-05). Doble Grado en Ing. Informática y ADE.\nIsmael Saleh Rabbu (2021-09-27). Grado en Ingeniería Telemática.\nDaniel Martín Cruz (2021-07-15). Grado en Ingeniería Telemática.\nFrancisco Javier Vicente Laso (2020-09-17). Grado en Ingeniería Telemática.\nSandra Lozano Sánchez (2020-07-23). Grado en Ingeniería Telemática.\nMiguel Serrano Armero (2020-07-17). Grado en Ingeniería de Sistemas Audiovisuales.\nAntonio de Padua Díaz Martínez (2020-07-17). Grado en Ingeniería Informática.\nÁlvaro Alfaro Navarro (2020-07-16). Grado en Ingeniería de Sistemas Audiovisuales.\nAntonio Honorato de la Peña (2020-07-15). Grado en Ingeniería Telemática.\nAlejandro García Martín (2019-03-07). Tutor.\nMiguel Rodríguez Ortega (2017-03-16). Grado en Ingeniería Telemática.\nGinés García Avilés (2016-02-24). Univ. Murcia.\nLuca Cominardi (2013). Erasmus Training Programme (2012-09-01 – 2013-03-01).\nFrancisco Ramos Santos (2009-07-24). PFC I.T.T. Sonido e Imagen.\nMiguel A. Rodelas Delgado (2007-10-02). PFC I.T.T. Sistemas Telecomunicación.\nVíctor J. García Mayoralas (2005-11-18). PFC Ing. Telecomunicación.\n\n\nCo-supervised with Carlos J. Bernardos\n\nJorge Saucedo Pavón (2018-10-04). Tutor.\nGuillermo Vázquez Sanchez (2018-07-11). Tutor.\nMargarita Albendea Albaladejo (2018-03-05). Tutor.\nRodrigo Mompó Redoli (2018-03-05).\nVicente Gaitán Garrido (2017-10-18). Tutor.\nJavier Bautista Ramos (2017-10-18).\nCristian Arribas Gonzalez (2017-10-02).\nDiego Sierra Ordóñez (2016-07-14).\nSergio González Díaz (2015-07-10).\nSebastián Álvarez Méndez (2015-10-16).\nDiego Lucero Gallego (2015-07-10). Tutor.\nMario Rodríguez Blanco (2015-03-09). Tutor.\nEnrique Herreros Jiménez (2014-07-10). Tutor.\nCarlos Donato Morales (2014-07-08).\nDiego Grande Benito (2013-09-24). Tutor.\nJavier de Benito Ruiz (2013-09-24). Tutor.\nRubén Montoro Terciado (2013-07-10). Tutor.\nJosé María Montes Yuste (2013-07-10). Tutor.\nElena López Orgaz (2012-10-08). Tutor.\nMiriam Marciel Noguera (2012-09-27).\nGuillermo Fernández Gutiérrez (2012-07-10). Tutor.\n\n\n\nInternships\n\nDidier Gamiette, June - August 2026\nEmmanuel Mera, June - July 2023."
+  },
+  {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "I have been involved in telecommunications and networking education since 2002, covering undergraduate and graduate levels."
+  },
+  {
+    "objectID": "teaching.html#current-courses",
+    "href": "teaching.html#current-courses",
+    "title": "Teaching",
+    "section": "Current Courses",
+    "text": "Current Courses\n\n\n\n\n\n\n\n\n\nCourse Name\nProgram\nRole\nYears\n\n\n\n\nArquitectura de redes de acceso y medio compartido\n2º Grado en Ing. de Comunicaciones Móviles y Espaciales / Telemática\nCoordinator\n21/22, 22/23, 23/24, 24/25, 25/26\n\n\nRedes Inalámbricas y 5G\nMáster en Industria Conectada 4.0\nCoordinator\n19/20, 20/21, 21/22, 22/23, 23/24, 24/25, 25/26\n\n\nRedes y protocolos de comunicación\nGrado en Ingeniería Robótica\nCoordinator\n24/25, 25/26"
+  },
+  {
+    "objectID": "teaching.html#past-lectures",
+    "href": "teaching.html#past-lectures",
+    "title": "Teaching",
+    "section": "Past Lectures",
+    "text": "Past Lectures\n\nUndergraduate Level (Engineering Degrees)\n\n\n\n\n\n\n\n\n\nCourse Name\nProgram\nRole\nYears\n\n\n\n\nTeoría de Redes\n2º Grado en Ing. Telemática\nLecturer / Coord.\n09/10 to 13/14 (Coord), 14/15 (Coord), 15/16 to 18/19 (Coord), 19/20 (Coord), 20/21 to 24/25\n\n\nRedes Inalámbricas y Móviles\nOptativa Grado Ing. Sonido e Imagen / Tec. Telecom\nLecturer / Coord.\n19/20, 20/21\n\n\nTransmisión de Datos\n3º Ing. Telecomunicación\nLecturer / Coord.\n02/03 to 06/07, 07/08 (C), 08/09 (C)\n\n\nRedes y Servicios de Comunicaciones I\n2º Ing. Téc. Telecom. - Sistemas\nLecturer\n02/03 to 07/08\n\n\nRedes y Servicios de Comunicaciones II\n3º Ing. Téc. Telecom. - Sistemas\nLecturer / Coord.\n06/07, 07/08 (C), 08/09 (C)\n\n\nRedes y Servicios de Comunicaciones\n2º Ing. Téc. Telecom. - Telemática\nLecturer / Coord.\n03/04 to 05/06, 06/07 (C), 07/08 (C)\n\n\nIngeniería de Servicios\n5º Ing. Telecomunicación\nLecturer\n07/08\n\n\n\n\n\nGraduate Level (M.Sc. in Telematics Engineering)\n\n\n\n\n\n\n\n\nCourse Name\nRole\nYears\n\n\n\n\nSimulation of Networks and Telematics Apps\nCoordinator\n12/13 (C), 14/15 to 20/21 (C)\n\n\nWireless Communications\nLecturer / Coord.\n14/15 (C), 15/16 to 19/20\n\n\nPerformance Evaluation of Networks\nCoordinator\n12/13 (C), 14/15 (C), 15/16 (C), 16/17, 18/19 (C)\n\n\nInternet Measurement\nLecturer / Coord.\n13/14 (C), 14/15 to 16/17, 17/18 (C)\n\n\nMobile Systems Communications\nCoordinator\n07/08 (C), 08/09, 10/11 (C), 11/12 (C)"
+  },
+  {
+    "objectID": "teaching.html#mentoring-supervision",
+    "href": "teaching.html#mentoring-supervision",
+    "title": "Teaching",
+    "section": "Mentoring & Supervision",
+    "text": "Mentoring & Supervision\nI am always interested in supervising motivated students for their Final Degree Project (TFG) or Master’s Thesis (TFM). Current topics of interest include:\n\nExperimental 5G/6G: Working with Open RAN and software-defined radio stacks.\nMachine Learning for Networking: Resource orchestration and traffic modeling.\nSustainability: Energy-efficient MAC protocols and virtualization.\n\n\n\n\n\n\n\nImportantNote for Prospective Students\n\n\n\nIf you would like to work with me, please follow the application instructions on my Research Page."
   }
 ]

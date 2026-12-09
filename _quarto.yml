@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: docs
+  render:
+    - "*.qmd"
+    - "!CLAUDE.md"
 
 website:
   title: "Pablo Serrano"
@@ -36,7 +39,7 @@ website:
         href: https://github.com/pbluc3m
 
   page-footer:
-    center: "Pablo Serrano | Universidad Carlos III de Madrid | Last updated: October 2026"
+    center: "Pablo Serrano | Universidad Carlos III de Madrid | Last updated: December 2026"
         
 format:
   html:
