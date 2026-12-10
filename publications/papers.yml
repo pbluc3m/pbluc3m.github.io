@@ -524,7 +524,7 @@
   year: 2007
   type: "journal"
   categories: [Journal, JCR, WiFi, QoS/Reliability]
-  path: "http://dx.doi.org/10.1007/s11276-006-6156-5"
+  path: "https://doi.org/10.1007/s11276-006-6972-9"
 
 - title: "End-to-end Delay Analysis and Admission Control in 802.11 DCF WLANs"
   authors: "A. Banchs, P. Serrano, A. Azcorra"
