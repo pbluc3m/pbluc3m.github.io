@@ -4,35 +4,35 @@
     "href": "teoria-colas.html",
     "title": "Teoría de Colas",
     "section": "",
-    "text": "Un recurso educativo gratuito para estudiantes y profesionales interesados en los fundamentos matemáticos de los sistemas de espera.\nAutores: Pablo Serrano y José Alberto Hernández"
+    "text": "Un libro de texto gratuito para aprender teoría de colas desde cero: de la probabilidad básica a las redes de colas, con ejemplos resueltos y problemas en cada capítulo.\n\nPablo Serrano y José Alberto Hernández · Universidad Carlos III de Madrid\n\n199 páginas 8 capítulos 92 problemas, muchos de examen En español CC BY-NC-SA 4.0\n\nDescargar en Zenodo Cómo citarlo\n\nDOI: 10.5281/zenodo.25086600 (siempre lleva a la última versión)"
   },
   {
-    "objectID": "teoria-colas.html#materiales-disponibles",
-    "href": "teoria-colas.html#materiales-disponibles",
+    "objectID": "teoria-colas.html#contenido",
+    "href": "teoria-colas.html#contenido",
     "title": "Teoría de Colas",
-    "section": "Materiales Disponibles",
-    "text": "Materiales Disponibles\n\n\n\n\nApuntes Teóricos\nEl texto completo con los fundamentos de la teoría de colas: procesos de Poisson, cadenas de Markov, modelos M/M/1, M/M/c, M/G/1 y más.\nDescargar PDF\n\nActualizado: Dic 2026\n\n\n\n\n\n\n\nBoletín de Problemas\nColección de ejercicios prácticos con problemas resueltos para afianzar los conceptos teóricos.\nDescargar PDF\n\nVersión: Dic 2026"
+    "section": "Contenido",
+    "text": "Contenido\n\nRepaso de estadística y probabilidad. Probabilidad condicionada, momentos, variables aleatorias discretas y continuas.\nLa variable aleatoria exponencial. La propiedad «sin memoria» y el análisis de varias exponenciales a la vez.\nProcesos de Poisson. Tres definiciones equivalentes y sus propiedades.\nTeoría de colas: fundamentos. Qué es un sistema de colas, la notación de Kendall y el teorema de Little.\nCadenas de Markov de tiempo discreto. Comunicación entre estados, evolución en el tiempo y distribución estacionaria.\nCadenas de Markov de tiempo continuo. Su evolución, la distribución estacionaria y cómo modelar un sistema con estados.\nTeoría de colas: sistemas básicos. M/M/1, M/M/m, M/M/∞, sistemas con rechazo (M/M/1/K, M/M/m/m) y procesos de nacimiento y muerte.\nTeoría de colas: sistemas avanzados. M/G/1, M/G/1 con prioridades, redes de colas y modelado de redes de comunicaciones.\n\nCada capítulo termina con problemas recomendados y adicionales, con la solución final en el margen."
   },
   {
-    "objectID": "teoria-colas.html#contenidos",
-    "href": "teoria-colas.html#contenidos",
+    "objectID": "teoria-colas.html#páginas-de-muestra",
+    "href": "teoria-colas.html#páginas-de-muestra",
     "title": "Teoría de Colas",
-    "section": "Contenidos",
-    "text": "Contenidos\n\n\n\nProcesos de Poisson\nCadenas de Markov\nModelo M/M/1\n\n\n\n\nModelo M/M/c\nColas con capacidad finita\nModelo M/G/1\n\n\n\n\nRedes de Jackson\nAplicaciones prácticas\nEjercicios resueltos"
+    "section": "Páginas de muestra",
+    "text": "Páginas de muestra\n\n\n\n\n\nEl comienzo del capítulo 4\n\n\n\n\n\n\n\nEl sistema M/M/1/K (capítulo 7)\n\n\n\n\n\n\n\nProblemas del capítulo 5, con la solución en el margen\n\n\n\n\n\n\n\n\n\n\nTipPara docentes\n\n\n\nHay un manual con las soluciones completas de todos los problemas, solo para profesores: pídemelo por correo desde tu cuenta institucional.\n¿Usas el libro en tu asignatura? Me encantará saberlo: escríbeme con la universidad y la asignatura.\nContactar"
   },
   {
-    "objectID": "teoria-colas.html#vista-previa",
-    "href": "teoria-colas.html#vista-previa",
+    "objectID": "teoria-colas.html#cómo-citar",
+    "href": "teoria-colas.html#cómo-citar",
     "title": "Teoría de Colas",
-    "section": "Vista Previa",
-    "text": "Vista Previa\n\n\n\nEjemplo del contenido de los apuntes\n\n\n\n\n\n\n\n\n\nTipPara Docentes\n\n\n\nExiste un manual de soluciones detallado destinado exclusivamente a profesores. Si deseas obtener una copia, por favor envíame un correo desde tu cuenta institucional.\nContactar"
+    "section": "Cómo citar",
+    "text": "Cómo citar\nPablo Serrano y José Alberto Hernández. Una introducción amable a la teoría de colas. Zenodo. DOI: 10.5281/zenodo.25086600.\n@book{serrano_hernandez_colas,\n  author    = {Serrano, Pablo and Hernández, José Alberto},\n  title     = {Una introducción amable a la teoría de colas},\n  publisher = {Zenodo},\n  doi       = {10.5281/zenodo.25086600},\n  url       = {https://doi.org/10.5281/zenodo.25086600}\n}"
   },
   {
     "objectID": "teoria-colas.html#licencia",
     "href": "teoria-colas.html#licencia",
     "title": "Teoría de Colas",
     "section": "Licencia",
-    "text": "Licencia\n\n\nEste obra está bajo una licencia CC BY-NC-SA 4.0: puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales, y distribuyas tus contribuciones bajo la misma licencia."
+    "text": "Licencia\n\n\nEsta obra está bajo una licencia CC BY-NC-SA 4.0: puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales y distribuyas tus contribuciones bajo la misma licencia."
   },
   {
     "objectID": "talks/index.html",

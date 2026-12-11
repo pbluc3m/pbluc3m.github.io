@@ -20,6 +20,41 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
+/* CSS for syntax highlighting */
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+  }
+pre.numberSource { margin-left: 3em;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
 </style>
 
 
@@ -41,6 +76,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-837c24957dd223c03c776248a4a67e8b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -155,9 +193,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#materiales-disponibles" id="toc-materiales-disponibles" class="nav-link active" data-scroll-target="#materiales-disponibles">Materiales Disponibles</a></li>
-  <li><a href="#contenidos" id="toc-contenidos" class="nav-link" data-scroll-target="#contenidos">Contenidos</a></li>
-  <li><a href="#vista-previa" id="toc-vista-previa" class="nav-link" data-scroll-target="#vista-previa">Vista Previa</a></li>
+  <li><a href="#contenido" id="toc-contenido" class="nav-link active" data-scroll-target="#contenido">Contenido</a></li>
+  <li><a href="#páginas-de-muestra" id="toc-páginas-de-muestra" class="nav-link" data-scroll-target="#páginas-de-muestra">Páginas de muestra</a></li>
+  <li><a href="#cómo-citar" id="toc-cómo-citar" class="nav-link" data-scroll-target="#cómo-citar">Cómo citar</a></li>
   <li><a href="#licencia" id="toc-licencia" class="nav-link" data-scroll-target="#licencia">Licencia</a></li>
   </ul>
 </nav>
@@ -185,99 +223,107 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<div class="grid align-items-center tc-hero">
+<div class="g-col-12 g-col-md-4">
+<p><a href="https://doi.org/10.5281/zenodo.25086600" class="nolightbox"><img src="images/teoria-colas/portada.png" class="tc-cover img-fluid" alt="Portada del libro «Una introducción amable a la teoría de colas»"></a></p>
+</div>
+<div class="g-col-12 g-col-md-8">
 <div class="lead">
-<p>Un recurso educativo gratuito para estudiantes y profesionales interesados en los fundamentos matemáticos de los <strong>sistemas de espera</strong>.</p>
+<p>Un libro de texto <strong>gratuito</strong> para aprender teoría de colas desde cero: de la probabilidad básica a las redes de colas, con ejemplos resueltos y problemas en cada capítulo.</p>
 </div>
-<p><strong>Autores:</strong> Pablo Serrano y José Alberto Hernández</p>
-<hr>
-<section id="materiales-disponibles" class="level2">
-<h2 class="anchored" data-anchor-id="materiales-disponibles">Materiales Disponibles</h2>
+<p><strong>Pablo Serrano</strong> y <strong>José Alberto Hernández</strong> · Universidad Carlos III de Madrid</p>
+<div class="tc-facts">
+<p><span class="badge text-bg-light">199 páginas</span> <span class="badge text-bg-light">8 capítulos</span> <span class="badge text-bg-light">92 problemas, muchos de examen</span> <span class="badge text-bg-light">En español</span> <span class="badge text-bg-light">CC BY-NC-SA 4.0</span></p>
+</div>
+<p><a href="https://doi.org/10.5281/zenodo.25086600" class="btn btn-primary btn-lg me-2 mt-2">Descargar en Zenodo</a> <a href="#cómo-citar" class="btn btn-outline-secondary mt-2">Cómo citarlo</a></p>
+<div class="small text-muted mt-2">
+<p>DOI: <a href="https://doi.org/10.5281/zenodo.25086600">10.5281/zenodo.25086600</a> (siempre lleva a la última versión)</p>
+</div>
+</div>
+</div>
+<section id="contenido" class="level2">
+<h2 class="anchored" data-anchor-id="contenido">Contenido</h2>
+<ol type="1">
+<li><strong>Repaso de estadística y probabilidad.</strong> Probabilidad condicionada, momentos, variables aleatorias discretas y continuas.</li>
+<li><strong>La variable aleatoria exponencial.</strong> La propiedad «sin memoria» y el análisis de varias exponenciales a la vez.</li>
+<li><strong>Procesos de Poisson.</strong> Tres definiciones equivalentes y sus propiedades.</li>
+<li><strong>Teoría de colas: fundamentos.</strong> Qué es un sistema de colas, la notación de Kendall y el teorema de Little.</li>
+<li><strong>Cadenas de Markov de tiempo discreto.</strong> Comunicación entre estados, evolución en el tiempo y distribución estacionaria.</li>
+<li><strong>Cadenas de Markov de tiempo continuo.</strong> Su evolución, la distribución estacionaria y cómo modelar un sistema con estados.</li>
+<li><strong>Teoría de colas: sistemas básicos.</strong> M/M/1, M/M/m, M/M/∞, sistemas con rechazo (M/M/1/K, M/M/m/m) y procesos de nacimiento y muerte.</li>
+<li><strong>Teoría de colas: sistemas avanzados.</strong> M/G/1, M/G/1 con prioridades, redes de colas y modelado de redes de comunicaciones.</li>
+</ol>
+<p>Cada capítulo termina con problemas recomendados y adicionales, con la solución final en el margen.</p>
+</section>
+<section id="páginas-de-muestra" class="level2">
+<h2 class="anchored" data-anchor-id="páginas-de-muestra">Páginas de muestra</h2>
 <div class="grid">
-<div class="g-col-12 g-col-md-6">
-<div class="card h-100">
-<section id="apuntes-teóricos" class="level3 card-title card-body">
-<h3 class="card-title anchored" data-anchor-id="apuntes-teóricos">Apuntes Teóricos</h3>
-<p>El texto completo con los fundamentos de la teoría de colas: procesos de Poisson, cadenas de Markov, modelos M/M/1, M/M/c, M/G/1 y más.</p>
-<p><a href="pdfs/introduccion-teoria-colas.pdf" class="btn btn-primary mt-2">Descargar PDF</a></p>
-<div class="text-muted small">
-<p>Actualizado: Dic 2026</p>
-</div>
-</section>
-</div>
-</div>
-<div class="g-col-12 g-col-md-6">
-<div class="card h-100">
-<section id="boletín-de-problemas" class="level3 card-title card-body">
-<h3 class="card-title anchored" data-anchor-id="boletín-de-problemas">Boletín de Problemas</h3>
-<p>Colección de ejercicios prácticos con problemas resueltos para afianzar los conceptos teóricos.</p>
-<p><a href="pdfs/boletin-problemas.pdf" class="btn btn-outline-primary mt-2">Descargar PDF</a></p>
-<div class="text-muted small">
-<p>Versión: Dic 2026</p>
-</div>
-</section>
-</div>
-</div>
-</div>
-<hr>
-</section>
-<section id="contenidos" class="level2">
-<h2 class="anchored" data-anchor-id="contenidos">Contenidos</h2>
-<div class="grid">
-<div class="g-col-6 g-col-md-4">
-<ul>
-<li>Procesos de Poisson</li>
-<li>Cadenas de Markov</li>
-<li>Modelo M/M/1</li>
-</ul>
-</div>
-<div class="g-col-6 g-col-md-4">
-<ul>
-<li>Modelo M/M/c</li>
-<li>Colas con capacidad finita</li>
-<li>Modelo M/G/1</li>
-</ul>
-</div>
-<div class="g-col-6 g-col-md-4">
-<ul>
-<li>Redes de Jackson</li>
-<li>Aplicaciones prácticas</li>
-<li>Ejercicios resueltos</li>
-</ul>
-</div>
-</div>
-<hr>
-</section>
-<section id="vista-previa" class="level2">
-<h2 class="anchored" data-anchor-id="vista-previa">Vista Previa</h2>
+<div class="g-col-12 g-col-md-4">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="images/ejemplo-colas.png" class="img-fluid rounded shadow figure-img" style="width:70.0%"></p>
-<figcaption>Ejemplo del contenido de los apuntes</figcaption>
+<p><a href="images/teoria-colas/muestra-75.png" class="lightbox" data-gallery="muestras" title="El comienzo del capítulo 4"><img src="images/teoria-colas/muestra-75.png" class="tc-page img-fluid figure-img" alt="El comienzo del capítulo 4"></a></p>
+<figcaption>El comienzo del capítulo 4</figcaption>
 </figure>
 </div>
-<hr>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/teoria-colas/muestra-159.png" class="lightbox" data-gallery="muestras" title="El sistema M/M/1/K (capítulo 7)"><img src="images/teoria-colas/muestra-159.png" class="tc-page img-fluid figure-img" alt="El sistema M/M/1/K (capítulo 7)"></a></p>
+<figcaption>El sistema M/M/1/K (capítulo 7)</figcaption>
+</figure>
+</div>
+</div>
+<div class="g-col-12 g-col-md-4">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="images/teoria-colas/muestra-114.png" class="lightbox" data-gallery="muestras" title="Problemas del capítulo 5, con la solución en el margen"><img src="images/teoria-colas/muestra-114.png" class="tc-page img-fluid figure-img" alt="Problemas del capítulo 5, con la solución en el margen"></a></p>
+<figcaption>Problemas del capítulo 5, con la solución en el margen</figcaption>
+</figure>
+</div>
+</div>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>Para Docentes
+<span class="screen-reader-only">Tip</span>Para docentes
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Existe un <strong>manual de soluciones detallado</strong> destinado exclusivamente a profesores. Si deseas obtener una copia, por favor envíame un correo desde tu cuenta institucional.</p>
+<p>Hay un <strong>manual con las soluciones completas</strong> de todos los problemas, solo para profesores: pídemelo por correo desde tu cuenta institucional.</p>
+<p>¿Usas el libro en tu asignatura? Me encantará saberlo: escríbeme con la universidad y la asignatura.</p>
 <p><a href="./contact.html" class="btn btn-outline-secondary btn-sm">Contactar</a></p>
 </div>
 </div>
-<hr>
+</section>
+<section id="cómo-citar" class="level2">
+<h2 class="anchored" data-anchor-id="cómo-citar">Cómo citar</h2>
+<p>Pablo Serrano y José Alberto Hernández. <em>Una introducción amable a la teoría de colas</em>. Zenodo. DOI: <a href="https://doi.org/10.5281/zenodo.25086600">10.5281/zenodo.25086600</a>.</p>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode bibtex code-with-copy"><code class="sourceCode bibtex"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="va">@book</span>{<span class="ot">serrano_hernandez_colas</span>,</span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>  <span class="dt">author</span>    = {Serrano, Pablo and Hernández, José Alberto},</span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>  <span class="dt">title</span>     = {Una introducción amable a la teoría de colas},</span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a>  <span class="dt">publisher</span> = {Zenodo},</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>  <span class="dt">doi</span>       = {10.5281/zenodo.25086600},</span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>  <span class="dt">url</span>       = {https://doi.org/10.5281/zenodo.25086600}</span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="licencia" class="level2">
 <h2 class="anchored" data-anchor-id="licencia">Licencia</h2>
 <div class="d-flex align-items-center gap-3">
-<p><a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png"></a></p>
-<p>Este obra está bajo una licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales, y distribuyas tus contribuciones bajo la misma licencia.</p>
+<p><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png"></a></p>
+<p>Esta obra está bajo una licencia <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>: puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales y distribuyas tus contribuciones bajo la misma licencia.</p>
 </div>
+<style>
+.tc-hero { margin-top: .5rem; margin-bottom: 1rem; }
+.tc-cover { width: 100%; max-width: 260px; display: block; margin: 0 auto; border: 1px solid #dee2e6;
+            box-shadow: 0 .6rem 1.4rem rgba(0, 43, 84, .18); border-radius: 2px; transition: transform .15s; }
+.tc-cover:hover { transform: translateY(-3px); }
+.tc-facts .badge { font-weight: 500; font-size: .85rem; margin: 0 .25rem .35rem 0; border: 1px solid #dee2e6; }
+.tc-page { border: 1px solid #dee2e6; box-shadow: 0 .3rem .8rem rgba(0, 0, 0, .08); }
+</style>
 
 
 </section>
@@ -697,6 +743,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

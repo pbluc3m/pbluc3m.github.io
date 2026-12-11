@@ -1,104 +1,102 @@
 ---
 title: "Teoría de Colas"
 subtitle: "Una introducción amable a la teoría de colas"
+lightbox: auto
+zenodo-doi: "10.5281/zenodo.25086600"
 ---
 
+::: {.grid .align-items-center .tc-hero}
+
+::: {.g-col-12 .g-col-md-4}
+[![](images/teoria-colas/portada.png){.tc-cover fig-alt="Portada del libro «Una introducción amable a la teoría de colas»"}](https://doi.org/{{< meta zenodo-doi >}}){.nolightbox}
+:::
+
+::: {.g-col-12 .g-col-md-8}
 ::: {.lead}
-Un recurso educativo gratuito para estudiantes y profesionales interesados en los fundamentos matemáticos de los **sistemas de espera**.
+Un libro de texto **gratuito** para aprender teoría de colas desde cero: de la probabilidad básica a las redes de colas, con ejemplos resueltos y problemas en cada capítulo.
 :::
 
-**Autores:** Pablo Serrano y José Alberto Hernández
+**Pablo Serrano** y **José Alberto Hernández** · Universidad Carlos III de Madrid
 
----
+::: {.tc-facts}
+[199 páginas]{.badge .text-bg-light} [8 capítulos]{.badge .text-bg-light} [92 problemas, muchos de examen]{.badge .text-bg-light} [En español]{.badge .text-bg-light} [CC BY-NC-SA 4.0]{.badge .text-bg-light}
+:::
 
-## Materiales Disponibles
+[Descargar en Zenodo](https://doi.org/{{< meta zenodo-doi >}}){.btn .btn-primary .btn-lg .me-2 .mt-2} [Cómo citarlo](#cómo-citar){.btn .btn-outline-secondary .mt-2}
+
+::: {.small .text-muted .mt-2}
+DOI: [{{< meta zenodo-doi >}}](https://doi.org/{{< meta zenodo-doi >}}) (siempre lleva a la última versión)
+:::
+:::
+
+:::
+
+## Contenido
+
+1. **Repaso de estadística y probabilidad.** Probabilidad condicionada, momentos, variables aleatorias discretas y continuas.
+2. **La variable aleatoria exponencial.** La propiedad «sin memoria» y el análisis de varias exponenciales a la vez.
+3. **Procesos de Poisson.** Tres definiciones equivalentes y sus propiedades.
+4. **Teoría de colas: fundamentos.** Qué es un sistema de colas, la notación de Kendall y el teorema de Little.
+5. **Cadenas de Markov de tiempo discreto.** Comunicación entre estados, evolución en el tiempo y distribución estacionaria.
+6. **Cadenas de Markov de tiempo continuo.** Su evolución, la distribución estacionaria y cómo modelar un sistema con estados.
+7. **Teoría de colas: sistemas básicos.** M/M/1, M/M/m, M/M/∞, sistemas con rechazo (M/M/1/K, M/M/m/m) y procesos de nacimiento y muerte.
+8. **Teoría de colas: sistemas avanzados.** M/G/1, M/G/1 con prioridades, redes de colas y modelado de redes de comunicaciones.
+
+Cada capítulo termina con problemas recomendados y adicionales, con la solución final en el margen.
+
+## Páginas de muestra
 
 ::: {.grid}
-
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
-### Apuntes Teóricos {.card-title}
-
-El texto completo con los fundamentos de la teoría de colas: procesos de Poisson, cadenas de Markov, modelos M/M/1, M/M/c, M/G/1 y más.
-
-[Descargar PDF](pdfs/introduccion-teoria-colas.pdf){.btn .btn-primary .mt-2}
-
-::: {.text-muted .small}
-Actualizado: Dic 2026
+::: {.g-col-12 .g-col-md-4}
+![El comienzo del capítulo 4](images/teoria-colas/muestra-75.png){.tc-page group="muestras"}
 :::
-
+::: {.g-col-12 .g-col-md-4}
+![El sistema M/M/1/K (capítulo 7)](images/teoria-colas/muestra-159.png){.tc-page group="muestras"}
+:::
+::: {.g-col-12 .g-col-md-4}
+![Problemas del capítulo 5, con la solución en el margen](images/teoria-colas/muestra-114.png){.tc-page group="muestras"}
 :::
 :::
-:::
-
-::: {.g-col-12 .g-col-md-6}
-::: {.card .h-100}
-::: {.card-body}
-### Boletín de Problemas {.card-title}
-
-Colección de ejercicios prácticos con problemas resueltos para afianzar los conceptos teóricos.
-
-[Descargar PDF](pdfs/boletin-problemas.pdf){.btn .btn-outline-primary .mt-2}
-
-::: {.text-muted .small}
-Versión: Dic 2026
-:::
-
-:::
-:::
-:::
-
-:::
-
----
-
-## Contenidos
-
-::: {.grid}
-
-::: {.g-col-6 .g-col-md-4}
-- Procesos de Poisson
-- Cadenas de Markov
-- Modelo M/M/1
-:::
-
-::: {.g-col-6 .g-col-md-4}
-- Modelo M/M/c
-- Colas con capacidad finita
-- Modelo M/G/1
-:::
-
-::: {.g-col-6 .g-col-md-4}
-- Redes de Jackson
-- Aplicaciones prácticas
-- Ejercicios resueltos
-:::
-
-:::
-
----
-
-## Vista Previa
-
-![Ejemplo del contenido de los apuntes](images/ejemplo-colas.png){.img-fluid .rounded .shadow fig-align="center" width="70%"}
-
----
 
 ::: {.callout-tip}
-## Para Docentes
+## Para docentes
 
-Existe un **manual de soluciones detallado** destinado exclusivamente a profesores. Si deseas obtener una copia, por favor envíame un correo desde tu cuenta institucional.
+Hay un **manual con las soluciones completas** de todos los problemas, solo para profesores: pídemelo por correo desde tu cuenta institucional.
+
+¿Usas el libro en tu asignatura? Me encantará saberlo: escríbeme con la universidad y la asignatura.
 
 [Contactar](contact.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
 
----
+## Cómo citar
+
+Pablo Serrano y José Alberto Hernández. *Una introducción amable a la teoría de colas*. Zenodo. DOI: [{{< meta zenodo-doi >}}](https://doi.org/{{< meta zenodo-doi >}}).
+
+```bibtex
+@book{serrano_hernandez_colas,
+  author    = {Serrano, Pablo and Hernández, José Alberto},
+  title     = {Una introducción amable a la teoría de colas},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.25086600},
+  url       = {https://doi.org/10.5281/zenodo.25086600}
+}
+```
 
 ## Licencia
 
 ::: {.d-flex .align-items-center .gap-3}
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
+<a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>
 
-Este obra está bajo una licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales, y distribuyas tus contribuciones bajo la misma licencia.
+Esta obra está bajo una licencia [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): puedes compartir y adaptar el material siempre que cites la fuente, no lo uses con fines comerciales y distribuyas tus contribuciones bajo la misma licencia.
 :::
+
+```{=html}
+<style>
+.tc-hero { margin-top: .5rem; margin-bottom: 1rem; }
+.tc-cover { width: 100%; max-width: 260px; display: block; margin: 0 auto; border: 1px solid #dee2e6;
+            box-shadow: 0 .6rem 1.4rem rgba(0, 43, 84, .18); border-radius: 2px; transition: transform .15s; }
+.tc-cover:hover { transform: translateY(-3px); }
+.tc-facts .badge { font-weight: 500; font-size: .85rem; margin: 0 .25rem .35rem 0; border: 1px solid #dee2e6; }
+.tc-page { border: 1px solid #dee2e6; box-shadow: 0 .3rem .8rem rgba(0, 0, 0, .08); }
+</style>
+```
