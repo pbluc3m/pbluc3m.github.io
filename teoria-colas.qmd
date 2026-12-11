@@ -3,6 +3,8 @@ title: "Teoría de Colas"
 subtitle: "Una introducción amable a la teoría de colas"
 lightbox: auto
 zenodo-doi: "10.5281/zenodo.25086600"
+aliases:
+  - old-teoria-colas.html
 ---
 
 ::: {.grid .align-items-center .tc-hero}

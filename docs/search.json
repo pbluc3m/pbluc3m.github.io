@@ -182,18 +182,32 @@
     "text": "Book Chapters\n\n\n   \n    \n    \n      Order By\n      Default\n      \n        Title\n      \n      \n        authors\n      \n      \n        publication\n      \n      \n        year\n      \n    \n  \n\n\n\n\n\n\nyear\n\n\n\nTitle\n\n\n\nauthors\n\n\n\npublication\n\n\n\n\n\n\n\n\n2018\n\n\nImplementation of Hardware and Software Platforms\n\n\nC. Y. Chang, D. Sabella, D. Garcia-Roger, D. Ferling, F. Tillman, G. M. Dell’Aera, L. G. Baltar, M. Farber, M. Payaro, D. Nikaein, P. Serrano, R. Knopp, S. Roger, S. Maryrargue, T. Rautio\n\n\n5G System Design: Architectural and Functional Considerations and Long Term Research, John Wiley and Sons\n\n\n\n\n\n\n2011\n\n\nTowards Carrier-Grade Quality in Heterogeneous Wireless Mesh Networks\n\n\nJ. Lessmann, P. Loureiro, J. Fitzpatrick, P. Serrano, A. Banchs\n\n\nWireless Multi-Access Environments and Quality of Service Provisioning: Solutions and Applications, IGI Global\n\n\n\n\n\n\n2008\n\n\nAnalysis and Configuration of IEEE 802.11e\n\n\nA. Banchs, P. Serrano\n\n\nMedium Access Control in Wireless Networks, Nova Science Publishers\n\n\n\n\n\n\n2007\n\n\nApplications and Configuration of 802.11e Wireless LANs\n\n\nA. Banchs, P. Serrano\n\n\nProgress in Wireless Communications Research, Nova Science Publishers\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "news-archive.html",
-    "href": "news-archive.html",
-    "title": "News Archive",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Pablo Serrano",
     "section": "",
-    "text": "[2026-07-01] PAISES-6G project started on June 1st, kick-off meeting in Madrid during June 10-11.\n[2025-12-15] Jesús Pérez-Valero, Premio Extraordinario de Doctorado UC3M, link al PDF\n[2025-05-15] TPC member IEEE INFOCOM 2026\n[2025-02-27] Cese como Director del Departamento de Ingeniería Telemática, link al PDF\n[2025-01-20] Nombrado Subdirector de Infraestructuras, Sostenibilidad y Digitalización de la Escuela Politécnica Superior, link al PDF"
+    "text": "I am a Full Professor at the Department of Telematic Engineering of Universidad Carlos III de Madrid and Deputy Director at IMDEA Networks Institute. My research focuses on wireless networking, performance evaluation, and the intersection of AI and communications."
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact Information",
-    "section": "",
-    "text": "Phone\nExtension: 8347\n\n\nLocation\nOffice: 4.1.C08\nBuilding: Torres Quevedo (Building 4)\nCampus: Leganés, Madrid\n\n\nMap\n\n\n\n\n\n\nPostal Address\nUniversidad Carlos III de Madrid\nAvenida de la Universidad, 30\n28911 Leganés, Madrid (Spain)\nEmail: pablo [arroba] it.uc3m.es\n(Please replace [arroba] with @)"
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Pablo Serrano",
+    "section": "Latest News",
+    "text": "Latest News\n\n[2026-10-01] Stepping down as Deputy Director of Infrastructure, Digitization, and Sustainability at UC3M.\n[2026-09-16] Our paper srsLTE: An Open-Source Platform for LTE Evolution and Experimentation has been selected for the WiNTECH 2026 Test-of-Time Award.\n[2026-07-28] Fist paper of PAISES-6G accepted! To be presented as Workshop/Special Session paper for presentation in the 2026 IEEE Conference on Standards for Communications and Networking (CSCN).\n[2026-07-21] Appointed Deputy Director at IMDEA Networks Institute.\n\nView older news in the Archive →"
+  },
+  {
+    "objectID": "index.html#recent-publications",
+    "href": "index.html#recent-publications",
+    "title": "Pablo Serrano",
+    "section": "Recent Publications",
+    "text": "Recent Publications\n\n\n\n\n\nReducing Mobility Trace Identifiability via Stochastic Roaming in IEEE 802.11 Networks\n\n\n\n\n\n2026 Mediterranean Artificial Intelligence and Networking Conference (MAIN 2026)\n\n\n2026\n\n\n\n\n\n\n\nAn AI-Enhanced Framework for Secure and Trustworthy 6G Services: The PAISES-6G Approach\n\n\n\n\n\nIEEE CSCN 2026 - SS1: Special Session 1 - AI-Native and Intent-Driven 6G Networks\n\n\n2026\n\n\n\n\n\n\n\nSpatiotemporal Characterization of Campus Wi-Fi Activity during the Iberian Peninsula Blackout\n\n\n\n\n\n7th International Conference on Communications, Signal Processing, and their Applications (ICCSPA 2026)\n\n\n2026\n\n\n\n\n\n\n\nOptimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios\n\n\n\n\n\nIEEE Transactions on Network and Service Management\n\n\n2025\n\n\n\n\n\n\n\nDiWi: A Transformer-Based Digital Twin for Wireless Mobility\n\n\n\n\n\nElsevier Computer Networks\n\n\n2025\n\n\n\n\n\nNo matching items\n\nView all publications →"
+  },
+  {
+    "objectID": "index.html#links",
+    "href": "index.html#links",
+    "title": "Pablo Serrano",
+    "section": "Links",
+    "text": "Links\n\nGrado en Ingeniería en Tecnología Cuántica con Mención Dual\n2nd Winter School on AI for 6G Communications\nInstitute IMDEA Networks\nSociedad Científica de Ingeniería Telemática\nNetworking conference statistics\nMyron Hlynka’s Queueing Theory Page"
   },
   {
     "objectID": "bio.html",
@@ -224,53 +238,18 @@
     "text": "Awards & Highlights\n\n[2026-09-16] The paper srsLTE: An Open-Source Platform for LTE Evolution and Experimentation has been selected for the WiNTECH 2026 Test-of-Time Award.\n[2025-12-15] Outstanding Thesis Award in Telematic Engineering (2023/24) for Jesús Pérez Valero, PDF link\n[2022-02-17] Distinguished Member of the 2022 INFOCOM Technical Program Commitee, PDF link\n[2021-12-02] Outstanding Thesis Award in Telematic Engineering (2015/16) for Ginés García Avilés, web link\n[2021-05-04] UC3M Excellence Award 2021 in the cathegory of Young Research Excellence Awards 2021, PDF link\n[2021-02-17] LanguageCert Level 2 Certificate in ESOL International (Listening, Reading, Writing) (Expert C1): high pass, PDF link\n[2020-06-10] Evaluación “Excelente+” en el programa DOCENTIA-UC3M en la convocatoria 2019-2020, PDF link\n[2020-01-30] Distinguished Member of the 2020 INFOCOM Technical Program Commitee, PDF link\n[2020-05-11] UC3M Excellence Award 2019 in the cathegory of Young Research Excellence Awards 2019, PDF link\n[2018-07-06] The paper Fair Coexistence of Scheduled and Random Access Wireless Networks: Unlicensed LTE/WiFi among the 50 most popular in IEEE/ACM Transactions on Networking for the 5th month in a row!\n[2016-12-13] Outstanding Thesis Award in Telematic Engineering (2015/16) for Pablo Salvador, web link\n[2016-10-03] ACM WiNTECH 2016 Best Paper Award for srsLTE: An Open-Source Platform for LTE Evolution and Experimentation\n[2015-09-29] Elevated to IEEE Senior Member, email\n[2014-11-28] Outstanding Thesis Award in Telematic Engineering (2013/14) for Andrés García-Saavedra, web link\n[2009-01-20] Outstanding Thesis Award in Telematic Engineering (2007/08), web link\n[2007-09-17] Jitel 2007 AT4 Wireless Best Paper Award, PDF link"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Pablo Serrano",
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact Information",
     "section": "",
-    "text": "I am a Full Professor at the Department of Telematic Engineering of Universidad Carlos III de Madrid and Deputy Director at IMDEA Networks Institute. My research focuses on wireless networking, performance evaluation, and the intersection of AI and communications."
+    "text": "Phone\nExtension: 8347\n\n\nLocation\nOffice: 4.1.C08\nBuilding: Torres Quevedo (Building 4)\nCampus: Leganés, Madrid\n\n\nMap\n\n\n\n\n\n\nPostal Address\nUniversidad Carlos III de Madrid\nAvenida de la Universidad, 30\n28911 Leganés, Madrid (Spain)\nEmail: pablo [arroba] it.uc3m.es\n(Please replace [arroba] with @)"
   },
   {
-    "objectID": "index.html#latest-news",
-    "href": "index.html#latest-news",
-    "title": "Pablo Serrano",
-    "section": "Latest News",
-    "text": "Latest News\n\n[2026-10-01] Stepping down as Deputy Director of Infrastructure, Digitization, and Sustainability at UC3M.\n[2026-09-16] Our paper srsLTE: An Open-Source Platform for LTE Evolution and Experimentation has been selected for the WiNTECH 2026 Test-of-Time Award.\n[2026-07-28] Fist paper of PAISES-6G accepted! To be presented as Workshop/Special Session paper for presentation in the 2026 IEEE Conference on Standards for Communications and Networking (CSCN).\n[2026-07-21] Appointed Deputy Director at IMDEA Networks Institute.\n\nView older news in the Archive →"
-  },
-  {
-    "objectID": "index.html#recent-publications",
-    "href": "index.html#recent-publications",
-    "title": "Pablo Serrano",
-    "section": "Recent Publications",
-    "text": "Recent Publications\n\n\n\n\n\nReducing Mobility Trace Identifiability via Stochastic Roaming in IEEE 802.11 Networks\n\n\n\n\n\n2026 Mediterranean Artificial Intelligence and Networking Conference (MAIN 2026)\n\n\n2026\n\n\n\n\n\n\n\nAn AI-Enhanced Framework for Secure and Trustworthy 6G Services: The PAISES-6G Approach\n\n\n\n\n\nIEEE CSCN 2026 - SS1: Special Session 1 - AI-Native and Intent-Driven 6G Networks\n\n\n2026\n\n\n\n\n\n\n\nSpatiotemporal Characterization of Campus Wi-Fi Activity during the Iberian Peninsula Blackout\n\n\n\n\n\n7th International Conference on Communications, Signal Processing, and their Applications (ICCSPA 2026)\n\n\n2026\n\n\n\n\n\n\n\nOptimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios\n\n\n\n\n\nIEEE Transactions on Network and Service Management\n\n\n2025\n\n\n\n\n\n\n\nDiWi: A Transformer-Based Digital Twin for Wireless Mobility\n\n\n\n\n\nElsevier Computer Networks\n\n\n2025\n\n\n\n\n\nNo matching items\n\nView all publications →"
-  },
-  {
-    "objectID": "index.html#links",
-    "href": "index.html#links",
-    "title": "Pablo Serrano",
-    "section": "Links",
-    "text": "Links\n\nGrado en Ingeniería en Tecnología Cuántica con Mención Dual\n2nd Winter School on AI for 6G Communications\nInstitute IMDEA Networks\nSociedad Científica de Ingeniería Telemática\nNetworking conference statistics\nMyron Hlynka’s Queueing Theory Page"
-  },
-  {
-    "objectID": "old-teoria-colas.html",
-    "href": "old-teoria-colas.html",
-    "title": "Teoría de Colas",
+    "objectID": "news-archive.html",
+    "href": "news-archive.html",
+    "title": "News Archive",
     "section": "",
-    "text": "Autores: Pablo Serrano y José Alberto Hernández\nEste sitio contiene el material actualizado del texto “Una introducción amable a la teoría de colas”. El objetivo de este trabajo es proporcionar un recurso accesible para estudiantes y profesionales interesados en los fundamentos de los sistemas de espera.\nDescargar Apuntes (PDF)\n(Actualizado: Oct 2024)\nBoletín de problemas (PDF)\n(Versión: Jun 2025)\n\n\n\n\n\nPágina de ejemplo"
-  },
-  {
-    "objectID": "old-teoria-colas.html#para-docentes",
-    "href": "old-teoria-colas.html#para-docentes",
-    "title": "Teoría de Colas",
-    "section": "Para Docentes",
-    "text": "Para Docentes\nExiste un manual de soluciones detallado destinado exclusivamente a profesores. Si deseas obtener una copia, por favor envíame un correo desde tu cuenta institucional (Aquí tienes un línk a la página de contacto →)."
-  },
-  {
-    "objectID": "old-teoria-colas.html#licencia",
-    "href": "old-teoria-colas.html#licencia",
-    "title": "Teoría de Colas",
-    "section": "Licencia",
-    "text": "Licencia\n\nEste obra está bajo una licencia de CC Reconocimiento-NoComercial-CompartirIgual 4.0."
+    "text": "[2026-07-01] PAISES-6G project started on June 1st, kick-off meeting in Madrid during June 10-11.\n[2025-12-15] Jesús Pérez-Valero, Premio Extraordinario de Doctorado UC3M, link al PDF\n[2025-05-15] TPC member IEEE INFOCOM 2026\n[2025-02-27] Cese como Director del Departamento de Ingeniería Telemática, link al PDF\n[2025-01-20] Nombrado Subdirector de Infraestructuras, Sostenibilidad y Digitalización de la Escuela Politécnica Superior, link al PDF"
   },
   {
     "objectID": "research.html",
