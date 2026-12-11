@@ -4,6 +4,8 @@ project:
   render:
     - "*.qmd"
     - "!CLAUDE.md"
+  resources:
+    - "pdfs/*.pdf"  # avisos del libro: no los enlaza ninguna página, pero las URL antiguas deben seguir sirviéndose
 
 website:
   title: "Pablo Serrano"
