@@ -58,12 +58,20 @@ Cada capítulo termina con problemas recomendados y adicionales, con la solució
 :::
 :::
 
+## Dónde se usa
+
+El libro aparece en la bibliografía de estas asignaturas de otras universidades:
+
+- **Universidad Politécnica de Madrid**, Grado en Ingeniería de Tecnologías y Servicios de Telecomunicación: *Redes y Servicios de Telecomunicación* ([guía docente](https://www.upm.es/comun_gauss/publico/guias/2026-27/GA_09TT_95000023_ES_2026-27.pdf)).
+- **Universidad de Valladolid**, Grado en Ingeniería de Tecnologías de Telecomunicación: *Ingeniería de Tráfico en Redes Telemáticas* ([guía docente](https://apps.stic.uva.es/guias_docentes/uploads/2026/460/45033/1/Documento.pdf)).
+- **Universidad de Extremadura**, Grado en Ingeniería Telemática en Telecomunicación: *Ingeniería de Teletráfico* ([guía docente](https://cume.unex.es/wp-content/uploads/sites/15/2026/06/plan1515-502508-2026-27.pdf)).
+
 ::: {.callout-tip}
 ## Para docentes
 
 Hay un **manual con las soluciones completas** de todos los problemas, solo para profesores: pídemelo por correo desde tu cuenta institucional.
 
-¿Usas el libro en tu asignatura? Me encantará saberlo: escríbeme con la universidad y la asignatura.
+¿Usas el libro en tu asignatura? Me encantará saberlo: escríbeme con la universidad y la asignatura y la añadiré a la lista.
 
 [Contactar](contact.qmd){.btn .btn-outline-secondary .btn-sm}
 :::
