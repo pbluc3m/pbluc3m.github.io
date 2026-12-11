@@ -4,59 +4,73 @@ date: ""
 listing:
   - id: journals
     contents: papers.yml
-    type: table
+    template: pubs.ejs
     include: 
       type: "journal"
     sort: "year desc"
+    page-size: 200
     #max-items: 10      # <--- Limits to top 10
     categories: true        # This enables the sidebar
     filter-ui: false
-    fields: [year, title, authors, publication]
-    field-display-names:
-      publication: "Journal"
+    fields: [year, title, authors, publication, pdf, jcr_q, jcr_if, jcr_cat, jcr_rank, core, core_year, core_url]
 
   - id: selected-confs
     contents: papers.yml
-    type: table
+    template: pubs.ejs
     include: 
       type: "selected_conf"
     sort: "year desc"
+    page-size: 200
     #max-items: 10      # <--- Limits to top 10
     categories: true        # Quarto merges this with the one above
     filter-ui: false
-    fields: [year, title, authors, publication]
-    field-display-names:
-      publication: "Conference"
+    fields: [year, title, authors, publication, pdf, jcr_q, jcr_if, jcr_cat, jcr_rank, core, core_year, core_url]
     
   - id: other-confs
     contents: papers.yml
-    type: table
+    template: pubs.ejs
     include: 
       type: "other_conf"
     sort: "year desc"
+    page-size: 200
     #max-items: 10      # <--- Limits to top 10
     categories: true        # Quarto merges this with the one above
     filter-ui: false
-    fields: [year, title, authors, publication]
-    field-display-names:
-      publication: "Conference"
+    fields: [year, title, authors, publication, pdf, jcr_q, jcr_if, jcr_cat, jcr_rank, core, core_year, core_url]
     
+  - id: books
+    contents: papers.yml
+    template: pubs.ejs
+    include:
+      type: "book"
+    sort: "year desc"
+    page-size: 200
+    categories: true
+    filter-ui: false
+    fields: [year, title, authors, publication, pdf, jcr_q, jcr_if, jcr_cat, jcr_rank, core, core_year, core_url]
+
   - id: book-chapters
     contents: papers.yml
-    type: table
+    template: pubs.ejs
     include: 
       type: "book_chapter"
     sort: "year desc"
+    page-size: 200
     #max-items: 10      # <--- Limits to top 10
     categories: true        # Quarto merges this with the one above
     filter-ui: false
-    fields: [year, title, authors, publication]
-#    field-display-names:
-#      publication: "Conference"
+    fields: [year, title, authors, publication, pdf, jcr_q, jcr_if, jcr_cat, jcr_rank, core, core_year, core_url]
 
 ---
 
-Main profiles: [Google Scholar](https://scholar.google.com/citations?user=p2v-k0AAAAAJ) | [ORCID](https://orcid.org/0000-0002-8646-0612) | [DBLP](https://dblp.org/pid/11/3342.html)
+```{=html}
+<div class="pub-profiles"><span>Main profiles:</span>
+<a href="https://scholar.google.com/citations?user=5exVXrIAAAAJ">Google Scholar</a>
+<a href="https://orcid.org/0000-0002-5176-0013">ORCID</a>
+<a href="https://dblp.org/pid/86/1897-1.html">DBLP</a>
+<a href="https://researchportal.uc3m.es/display/inv22404">UC3M Research Portal</a>
+</div>
+```
 
 ## Journals
 
@@ -70,6 +84,10 @@ Main profiles: [Google Scholar](https://scholar.google.com/citations?user=p2v-k0
 
 ## Other Conferences & Workshops
 :::{#other-confs}
+:::
+
+## Books
+:::{#books}
 :::
 
 ## Book Chapters
@@ -115,3 +133,22 @@ h2 {
   color: #2c3e50;
 }
 </style>
+```{=html}
+<script>
+// Split Quarto's single category list into blocks: type, topic, ranking.
+document.addEventListener("DOMContentLoaded", () => {
+  const box = document.querySelector(".quarto-listing-category");
+  if (!box) return;
+  const TYPES = ["Journal", "Conference", "Book", "Book Chapter"];
+  const RANKS = ["JCR", "JCR Q1", "JCR Q2", "JCR Q3", "JCR Q4", "CORE", "CORE A*", "CORE A", "CORE B", "CORE C"];
+  const name = el => el.firstChild.textContent.trim();
+  const items = [...box.querySelectorAll(".category")];
+  const all = items.filter(el => el.dataset.category === "");
+  const types = TYPES.map(t => items.find(el => name(el) === t)).filter(Boolean);
+  const ranks = RANKS.map(t => items.find(el => name(el) === t)).filter(Boolean);
+  const topics = items.filter(el => !all.includes(el) && !types.includes(el) && !ranks.includes(el));
+  const head = t => Object.assign(document.createElement("div"), {className: "category-group", textContent: t});
+  box.replaceChildren(...all, head("Type"), ...types, head("Topic"), ...topics, head("Ranking"), ...ranks);
+});
+</script>
+```

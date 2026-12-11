@@ -6,6 +6,7 @@ project:
     - "!CLAUDE.md"
   resources:
     - "pdfs/*.pdf"  # avisos del libro: no los enlaza ninguna página, pero las URL antiguas deben seguir sirviéndose
+    - "publications/pdfs/*.pdf"  # copias de autor de los artículos (botón PDF)
 
 website:
   title: "Pablo Serrano"

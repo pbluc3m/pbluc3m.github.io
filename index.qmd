@@ -23,11 +23,13 @@ about:
 listing:
   - id: recent-pubs
     contents: publications/papers.yml # Point to your yaml file path
-    type: default                     # "default" looks better on homepages than a table
+    template: publications/pubs.ejs   # same compact list as the Publications page
+    exclude:
+      type: "book"
     sort: "year desc"
     max-items: 5                      # Only shows the 5 most recent
     image-placeholder: none           # Keeps it clean
-    fields: [title, publication, year]
+    fields: [year, title, authors, publication, pdf]
 ---
 
 ### Welcome

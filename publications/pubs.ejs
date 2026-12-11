@@ -1,0 +1,20 @@
+<%
+// Compact publication list: title → DOI (path), authors · venue below,
+// badges PDF (author's copy, field «pdf») and DOI on the right.
+const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const me = s => esc(s).replace(/(P\. Serrano|Pablo Serrano)/g, "<strong>$1</strong>");
+%>
+```{=html}
+<ul class="list pubs-list">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>>
+<span class="pl-year"><%= item.year %></span>
+<div class="pl-body">
+<div class="pl-title"><% if (item.path) { %><a href="<%- item.path %>"><%= item.title %></a><% } else { %><%= item.title %><% } %></div>
+<div class="pl-meta"><%= me(item.authors) %> · <em><%= item.publication %></em><% if (item.jcr_q) { %> <span class="pub-rank<%- item.jcr_q === "Q1" ? " top" : "" %>" title="JCR · IF <%- item.jcr_if %> · <%- item.jcr_cat %>: <%- item.jcr_rank %>">JCR <%- item.jcr_q %></span><% } %><% if (item.core) { %> <a class="pub-rank<%- /^A/.test(item.core) ? " top" : "" %>" href="<%- item.core_url %>" title="CORE <%- item.core_year %> ranking">CORE <%- item.core %></a><% } %></div>
+</div>
+<span class="pl-links"><% if (item.pdf) { %><a class="pub-badge pub-pdf" href="<%- item.pdf %>" title="Author's copy (PDF)">PDF</a><% } %><% const ext = item.doi || item.path; if (ext) { const isDoi = /doi\.org\//.test(ext); %><a class="pub-badge" href="<%- ext %>" title="<%- isDoi ? "Publisher's version" : "Publisher's page" %>"><%- isDoi ? "DOI" : "Link" %></a><% } %></span>
+</li>
+<% } %>
+</ul>
+```

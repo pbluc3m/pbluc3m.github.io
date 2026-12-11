@@ -141,3 +141,26 @@ figcaption,
   color: var(--uc3m-text-muted);
   margin-bottom: 1rem;
 }
+
+/* Publication lists (publications/pubs.ejs) and profile links */
+.pub-profiles { display:flex; flex-wrap:wrap; gap:.5em; align-items:center; margin-bottom:1.2em; }
+.pub-profiles span { color:#6c757d; margin-right:.2em; }
+.pub-profiles a { border:1px solid #002b54; border-radius:999px; padding:.15em .8em; font-size:.9em; text-decoration:none; color:#002b54; }
+.pub-profiles a:hover { background:#002b54; color:#fff; }
+.pubs-list { list-style:none; padding:0; }
+.pubs-list li { display:flex; gap:.9em; align-items:baseline; padding:.55em 0; border-bottom:1px solid #e9ecef; }
+.pl-year { color:#6c757d; min-width:2.6em; }
+.pl-body { flex:1; }
+.pl-title a { font-weight:500; }
+.pl-meta { font-size:.88em; color:#495057; margin-top:.1em; }
+.pl-meta strong { color:#212529; }
+.pl-links { white-space:nowrap; }
+.pub-badge { display:inline-block; font-size:.72em; font-weight:600; padding:.1em .45em; margin-left:.25em;
+  border:1px solid #002b54; border-radius:3px; color:#002b54; text-decoration:none; }
+.pub-badge:hover { background:#002b54; color:#fff; }
+.pub-pdf { background:#002b54; color:#fff; }
+.pub-rank { display:inline-block; font-size:.75em; font-weight:600; font-style:normal; padding:0 .45em; margin-left:.3em;
+  border-radius:3px; background:#e9ecef; color:#495057; text-decoration:none; white-space:nowrap; cursor:help; }
+a.pub-rank { cursor:pointer; }
+.pub-rank.top { background:#e3ecf6; color:#002b54; }
+.quarto-listing-category .category-group { margin-top:.8em; font-size:.75em; font-weight:600; text-transform:uppercase; letter-spacing:.05em; color:#6c757d; }

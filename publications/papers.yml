@@ -6,546 +6,863 @@
   authors: "L. E. Chatzieleftheriou, J. Pérez-Valero, J. Martín-Pérez, P. Serrano"
   publication: "IEEE Transactions on Network and Service Management"
   year: 2025
+  pdf: "/publications/pdfs/2025-livia-tnsm-v2n.pdf"
   type: "journal"
-  categories: [Journal, JCR, Vehicular, Energy]
+  categories: [Journal, JCR, Vehicular, Energy, JCR Q1]
   path: "https://doi.org/10.1109/TNSM.2025.3605408"
+  jcr_q: "Q1"
+  jcr_if: "5.4"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "42/258"
 
 - title: "DiWi: A Transformer-Based Digital Twin for Wireless Mobility"
   authors: "J. M. Montes-Lopez, P. Serrano, M. Gramaglia, A. Banchs"
   publication: "Elsevier Computer Networks"
   year: 2025
+  pdf: "/publications/pdfs/2025-montes-comnet-diwi.pdf"
   type: "journal"
-  categories: [Journal, JCR, Machine Learning, WiFi]
+  categories: [Journal, JCR, Machine Learning, WiFi, JCR Q1]
   path: "https://doi.org/10.1016/j.comnet.2025.111571"
+  jcr_q: "Q1"
+  jcr_if: "4.6"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "11/60"
 
 - title: "Minimum-Cost Design of Auto-Scaling Server Farms Providing Reliability Guarantees"
   authors: "J. Pérez-Valero, P. Serrano, J. Garcia-Reinoso, A. Banchs, X. Costa-Perez"
   publication: "IEEE Open Journal of the Communications Society"
   year: 2025
+  pdf: "/publications/pdfs/2025-perez-ojcoms-configuration.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability]
+  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability, JCR Q1]
   path: "https://doi.org/10.1109/OJCOMS.2025.3586088"
+  jcr_q: "Q1"
+  jcr_if: "6.1"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "23/120"
 
 - title: "ATELIER: service tailored and limited-trust network analytics using cooperative learning"
   authors: "M. Milani, D. Bega, M. Gramaglia, P. Serrano, C. Mannweiler"
   publication: "IEEE Open Journal of the Communications Society"
   year: 2024
+  pdf: "/publications/pdfs/2024-milani-ojcoms-atelier.pdf"
   type: "journal"
-  categories: [Journal, JCR, Machine Learning, 5G/6G]
+  categories: [Journal, JCR, Machine Learning, 5G/6G, JCR Q1]
   path: "https://doi.org/10.1109/OJCOMS.2024.3401746"
+  jcr_q: "Q1"
+  jcr_if: "6.1"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "23/120"
 
 - title: "Can I Add a VR Flow? On the Maximum Capacity of 5G to Support 360º Video"
   authors: "P. Serrano, A. Virdis, F. Gringoli, M. Gramaglia"
   publication: "IEEE Communications Magazine"
   year: 2024
+  pdf: "/publications/pdfs/2024-serrano-commag-vrflow.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, QoS/Reliability]
+  categories: [Journal, JCR, 5G/6G, QoS/Reliability, JCR Q1]
   path: "https://doi.org/10.1109/MCOM.005.2300756"
+  jcr_q: "Q1"
+  jcr_if: "8.2"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "12/120"
 
 - title: "Performance Trade-offs of Auto Scaling Schemes for NFV with Reliability Requirements"
   authors: "J. Perez-Valero, J. Garcia-Reinoso, A. Banchs, P. Serrano, J. Ortin, X. Costa-Perez"
   publication: "Elsevier Computer Communications"
   year: 2023
+  pdf: "/publications/pdfs/2023-perez-comcom-tradeoff.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability]
+  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability, JCR Q1]
   path: "https://doi.org/10.1016/j.comcom.2023.10.001"
+  jcr_q: "Q1"
+  jcr_if: "6"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "18/88"
 
 - title: "Network Automation and Data Analytics in 3GPP 5G Systems"
   authors: "M.A. García-Martín, M. Gramaglia, P. Serrano"
   publication: "IEEE Network"
   year: 2024
+  pdf: "/publications/pdfs/2023-garcia-network-analytics.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Machine Learning]
+  categories: [Journal, JCR, 5G/6G, Machine Learning, JCR Q1]
   path: "https://doi.org/10.1109/MNET.2023.3321524"
+  jcr_q: "Q1"
+  jcr_if: "9.3"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "4/51"
 
 - title: "Energy-Aware Adaptive Scaling of Server Farms for NFV with Reliability Requirements"
   authors: "J. Perez-Valero, A. Banchs, P. Serrano, J. Ortin, J. Garcia-Reinoso, X. Costa-Perez"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2023
+  pdf: "/publications/pdfs/2023-perez-tmc-scaling.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, Energy]
+  categories: [Journal, JCR, NFV/Cloud, Energy, JCR Q1]
   path: "https://doi.org/10.1109/TMC.2023.3288604"
+  jcr_q: "Q1"
+  jcr_if: "7.9"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "15/158"
 
 - title: "Serverless Vehicular Edge Computing for the Internet of Vehicles"
   authors: "F. Alam, A. N. Toosi, M. A. Cheema, C. Cicconetti, P. Serrano, A. Iosup, Z. Tari, A. Sarvi"
   publication: "IEEE Internet Computing"
   year: 2023
+  pdf: "/publications/pdfs/2023-alam-ic-serverless.pdf"
   type: "journal"
-  categories: [Journal, JCR, Vehicular, NFV/Cloud]
+  categories: [Journal, JCR, Vehicular, NFV/Cloud, JCR Q2]
   path: "https://doi.org/10.1109/MIC.2023.3271641"
+  jcr_q: "Q2"
+  jcr_if: "3.2"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "41/108"
 
 - title: "Design and Validation of an Open Source Cloud Native Mobile Network"
   authors: "Nikolaos Apostolakis, Marco Gramaglia, Pablo Serrano"
   publication: "IEEE Communications Magazine"
   year: 2022
+  pdf: "/publications/pdfs/2022-apostolakis-commag-oscnmn.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, NFV/Cloud]
+  categories: [Journal, JCR, 5G/6G, NFV/Cloud, JCR Q1]
   path: "https://doi.org/10.1109/MCOM.003.2200195"
+  jcr_q: "Q1"
+  jcr_if: "11.2"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "11/275"
 
 - title: "Exploiting radio access information to improve performance of remote-controlled mobile robots in MEC-based 5G networks"
   authors: "Winnie Nakimuli, Jaime Garcia-Reinoso, J. Enrique Sierra-Garcia, Pablo Serrano"
   publication: "Elsevier Computer Networks"
   year: 2022
+  pdf: "/publications/pdfs/2022-nakimuli-comnet-exploiting.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Vehicular]
+  categories: [Journal, JCR, 5G/6G, Vehicular, JCR Q1]
   path: "https://doi.org/10.1016/j.comnet.2022.109061"
+  jcr_q: "Q1"
+  jcr_if: "5.6"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "9/63"
 
 - title: "Monitoring Platform Evolution towards Serverless Computing for 5G and Beyond Systems"
   authors: "R. Perez, P. Benedetti, M. Pergolesi, J. Garcia-Reinoso, A. Zabala, P. Serrano, et al."
   publication: "IEEE Transactions on Network and Service Management"
   year: 2022
+  pdf: "/publications/pdfs/2022-perez-tnsm-monitoring.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, 5G/6G]
+  categories: [Journal, JCR, NFV/Cloud, 5G/6G, JCR Q2]
   path: "https://doi.org/10.1109/TNSM.2022.3150586"
+  jcr_q: "Q2"
+  jcr_if: "5.3"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "49/158"
 
 - title: "Analysis of scaling policies for NFV providing 5G/6G reliability levels with fallible servers"
   authors: "Jorge Ortín, Pablo Serrano, Jaime García-Reinoso, Albert Banchs"
   publication: "IEEE Transactions on Network and Service Management"
   year: 2022
+  pdf: "/publications/pdfs/2022-ortin-tnsm-reliability.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability]
+  categories: [Journal, JCR, NFV/Cloud, QoS/Reliability, JCR Q2]
   path: "https://doi.org/10.1109/TNSM.2022.3147146"
 
 # 53
+  jcr_q: "Q2"
+  jcr_if: "5.3"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "49/158"
 
 - title: "Balloons in the Sky: Unveiling the Characteristics and Trade-offs of the Google Loon Service"
   authors: "Pablo Serrano, Marco Gramaglia, Francesco Mancini, Luca Chiaraviglio, Giuseppe Bianchi"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2023
+  pdf: "/publications/pdfs/2021-serrano-tmc-loons.pdf"
   type: "journal"
-  categories: [Journal, JCR, Measurements]
+  categories: [Journal, JCR, Measurements, JCR Q1]
   path: "https://doi.org/10.1109/TMC.2021.3135976"
+  jcr_q: "Q1"
+  jcr_if: "6.075"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "17/93"
 
 - title: "Deployment and Evaluation of an Industry 4.0 Use Case over 5G"
   authors: "Winnie Nakimuli, Jaime Garcia-Reinoso, J. Enrique Sierra-Garcia, Pablo Serrano, I. Quintana Fernández"
   publication: "IEEE Communications Magazine"
   year: 2021
+  pdf: "/publications/pdfs/2021-nakimuli-commag-ic40.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Vehicular]
+  categories: [Journal, JCR, 5G/6G, Vehicular, JCR Q1]
   path: "https://doi.org/10.1109/MCOM.001.2001104"
+  jcr_q: "Q1"
+  jcr_if: "9.03"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "7/93"
 
 - title: "An Experimental Publish-Subscribe Monitoring Assessment to Beyond 5G Networks"
   authors: "Ramón Pérez, Jaime-Garcia-Reinoso, Aitor Zabala, Pablo Serrano, Albert Banchs"
   publication: "EURASIP Journal on Wireless Communications and Networking"
   year: 2021
+  pdf: "/publications/pdfs/2021-perez-eurasip-monitoring.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Measurements]
+  categories: [Journal, JCR, 5G/6G, Measurements, JCR Q3]
   path: "https://doi.org/10.1186/s13638-021-01962-y"
+  jcr_q: "Q3"
+  jcr_if: "2.599"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "147/276"
 
 - title: "ACHO: A Framework for Flexible Re-Orchestration of Virtual Network Functions"
   authors: "Gines Garcia-Aviles, Carlos Donato, Marco Gramaglia, Pablo Serrano, Albert Banchs"
   publication: "Elsevier Computer Networks"
   year: 2020
+  pdf: "/publications/pdfs/2020-garcia-comnet-acho.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud]
+  categories: [Journal, JCR, NFV/Cloud, JCR Q1]
   path: "https://doi.org/10.1016/j.comnet.2020.107382"
+  jcr_q: "Q1"
+  jcr_if: "4.474"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "9/53"
 
 - title: "Experimenting with open source tools to deploy a multi-service and multi-slice mobile network"
   authors: "Gines Garcia-Aviles, Marco Gramaglia, Pablo Serrano, F. Gringoli, S. Fuente-Pascual, I. Labrador Pavón"
   publication: "Elsevier Computer Communications"
   year: 2020
+  pdf: "/publications/pdfs/2019-garcia-comcom-experimenting.pdf"
   type: "journal"
-  categories: [Journal, JCR, Network Slicing, 5G/6G]
+  categories: [Journal, JCR, Network Slicing, 5G/6G, JCR Q2]
   path: "https://doi.org/10.1016/j.comcom.2019.11.003"
+  jcr_q: "Q2"
+  jcr_if: "3.167"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "41/91"
 
 - title: "A Future-proof Architecture for Management and Orchestration of Multi-domain NextGen Networks"
   authors: "Vincenzo Sciancalepore, Christian Mannweiler, F. Z. Youssaf, P. Serrano, M. Gramaglia, et al."
   publication: "IEEE Access"
   year: 2019
+  pdf: "/publications/pdfs/2019-sciancalepore-ieeeaccess-future.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, 5G/6G]
+  categories: [Journal, JCR, NFV/Cloud, 5G/6G, JCR Q1]
   path: "https://doi.org/10.1109/ACCESS.2019.2923364"
+  jcr_q: "Q1"
+  jcr_if: "3.745"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "35/156"
 
 - title: "Experimental QoE Evaluation of Multicast Video Delivery over IEEE 802.11aa WLANs"
   authors: "Francesco Gringoli, Pablo Serrano, Iñaki Úcar, Nicola Facchi, Arturo Azcorra"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2019
+  pdf: "/publications/pdfs/2018-gringoli-tmc-80211aa-GATS.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q1]
   path: "https://doi.org/10.1109/TMC.2018.2876000"
   
 # 46 
+  jcr_q: "Q1"
+  jcr_if: "5.112"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "35/223"
 
 - title: "POSENS: a Practical Open-source Solution for End-to-end Network Slicing"
   authors: "G. García-Avilés, M. Gramaglia, P. Serrano, A. Banchs"
   publication: "IEEE Wireless Communications Magazine"
   year: 2018
+  pdf: "/publications/pdfs/2018-garcia-wcm-posens.pdf"
   type: "journal"
-  categories: [Journal, JCR, Network Slicing, 5G/6G]
+  categories: [Journal, JCR, Network Slicing, 5G/6G, JCR Q1]
   path: "https://doi.org/10.1109/MWC.2018.1800050"
+  jcr_q: "Q1"
+  jcr_if: "11"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "2/155"
 
 - title: "Performance Assessment of Open Software Platforms for 5G Prototyping"
   authors: "F. Gringoli, P. Patras, C. Donato, P. Serrano, Y. Grunenberger"
   publication: "IEEE Wireless Communications Magazine"
   year: 2018
+  pdf: "/publications/pdfs/2018-gringoli-wcm-assessment.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Measurements]
+  categories: [Journal, JCR, 5G/6G, Measurements, JCR Q1]
   path: "https://doi.org/10.1109/MWC.2018.1800049"
+  jcr_q: "Q1"
+  jcr_if: "11"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "2/155"
 
 - title: "Design, implementation and experimental validation of a 5G energy-aware reconfigurable hotspot"
   authors: "N. Bartzoudis, M. Miozzo, C. Donato, P. Harbanau, et al."
   publication: "Elsevier Computer Communications"
   year: 2018
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Energy]
+  categories: [Journal, JCR, 5G/6G, Energy, JCR Q2]
   path: "https://doi.org/10.1016/j.comcom.2018.06.008"
+  jcr_q: "Q2"
+  jcr_if: "2.766"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "54/155"
 
 - title: "The path towards a cloud-aware mobile network protocol stack"
   authors: "P. Serrano, M. Gramaglia, D. Bega, D. Gutiérrez-Estévez, et al."
   publication: "Transactions on Emerging Telecommunications Technologies"
   year: 2018
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, 5G/6G]
+  categories: [Journal, JCR, NFV/Cloud, 5G/6G, JCR Q3]
   path: "https://doi.org/10.1002/ett.3312"
+  jcr_q: "Q3"
+  jcr_if: "1.258"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "66/104"
 
 - title: "Design and Analysis of 5G Scenarios with simmer: An R Package for Fast DES Prototyping"
   authors: "I. Úcar, J. A. Hernández, P. Serrano, A. Azcorra"
   publication: "IEEE Communications Magazine"
   year: 2018
+  pdf: "/publications/pdfs/2018-ucar-commag-simmer.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Measurements]
+  categories: [Journal, JCR, 5G/6G, Measurements, JCR Q1]
   path: "https://doi.org/10.1109/MCOM.2018.1700960"
+  jcr_q: "Q1"
+  jcr_if: "10.356"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "7/266"
 
 - title: "Experimental evaluation of SDN-based service provisioning in mobile networks"
   authors: "L. Cominardi, C. J. Bernardos, P. Serrano, A. Banchs, A. de la Oliva"
   publication: "Elsevier Computer Standards and Interfaces"
   year: 2018
+  pdf: "/publications/pdfs/2018-cominardi-csi-evaluation.pdf"
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud]
+  categories: [Journal, JCR, NFV/Cloud, JCR Q2]
   path: "https://doi.org/10.1016/j.csi.2018.01.004"
 
 # 40
+  jcr_q: "Q2"
+  jcr_if: "2.411"
+  jcr_cat: "Computer Science, Software Engineering"
+  jcr_rank: "29/107"
 
 - title: "Fair Coexistence of Scheduled and Random Access Wireless Networks: Unlicensed LTE/WiFi"
   authors: "C. Cano, D. Leith, A. Garcia-Saavedra, P. Serrano"
   publication: "IEEE/ACM Transactions on Networking"
   year: 2017
+  pdf: "/publications/pdfs/2017-cano-ton-coexistence.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, 5G/6G]
+  categories: [Journal, JCR, WiFi, 5G/6G, JCR Q1]
   path: "http://dx.doi.org/10.1109/TNET.2017.2731377"
+  jcr_q: "Q1"
+  jcr_if: "3.11"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "6/52"
 
 - title: "On the Energy Efficiency of Rate and Transmission Power Control in 802.11"
   authors: "I. Úcar, C. Donato, P. Serrano, A. Garcia-Saavedra, A. Azcorra, A. Banchs"
   publication: "Elsevier Computer Communications"
   year: 2017
+  pdf: "/publications/pdfs/2017-ucar-comcom-ontheenergy.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q2]
   path: "https://doi.org/10.1016/j.comcom.2017.07.002"
+  jcr_q: "Q2"
+  jcr_if: "2.613"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "46/148"
 
 - title: "uNap: Practical Micro-Sleeps for 802.11 WLANs"
   authors: "A. Azcorra, I. Úcar, F. Gringoli, A. Banchs, P. Serrano"
   publication: "Elsevier Computer Communications"
   year: 2017
+  pdf: "/publications/pdfs/2017-ucar-comcom-unap.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q2]
   path: "https://doi.org/10.1016/j.comcom.2017.06.008"
+  jcr_q: "Q2"
+  jcr_if: "2.613"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "46/148"
 
 - title: "Resource-on-Demand Schemes in 802.11 WLANs with Non-Zero Start-Up Times"
   authors: "J. Ortín, C. Donato, P. Serrano, A. Banchs"
   publication: "IEEE Journal on Selected Areas in Communications"
   year: 2016
+  pdf: "/publications/pdfs/2016-ortin-jsac-rod.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q1]
   path: "http://dx.doi.org/10.1109/JSAC.2016.2624158"
+  jcr_q: "Q1"
+  jcr_if: "8.085"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "8/262"
 
 - title: "Flex5Gware: Flexible and efficient hardware and software platforms for 5G network elements and devices"
   authors: "M. Payaró, M. Faerber, P. Vlacheas, N. Bartzoudis, F. Tillman, D. Ferling, V. Berg, T. Rautio, P. Serrano, D. Sabella"
   publication: "Wiley Trans. Emerging Tel. Tech."
   year: 2016
   type: "journal"
-  categories: [Journal, JCR, 5G/6G]
+  categories: [Journal, JCR, 5G/6G, JCR Q3]
   path: "http://dx.doi.org/10.1002/ett.3070"
+  jcr_q: "Q3"
+  jcr_if: "1.535"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "54/89"
 
 - title: "Optimal configuration of a resource-on-demand 802.11 WLAN with non-zero start-up times"
   authors: "J. Ortín, P. Serrano, C. Donato"
   publication: "Elsevier Computer Communications"
   year: 2016
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q1]
   path: "http://dx.doi.org/10.1016/j.comcom.2016.04.022"
+  jcr_q: "Q1"
+  jcr_if: "3.338"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "23/146"
 
 - title: "Thwarting Selfish Behavior in 802.11 WLANs"
   authors: "A. Banchs, J. Ortín, A. García-Saavedra, D. Leith, P. Serrano"
   publication: "IEEE/ACM Transactions on Networking"
   year: 2016
+  pdf: "/publications/pdfs/2015-banchs-ton-thwart.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q1]
   path: "http://dx.doi.org/10.1109/TNET.2014.2369535"
+  jcr_q: "Q1"
+  jcr_if: "3.376"
+  jcr_cat: "Computer Science, Theory & Methods"
+  jcr_rank: "13/104"
 
 - title: "An OpenFlow Architecture for Energy Aware Traffic Engineering in Mobile Networks"
   authors: "C. Donato, P. Serrano, A. de la Oliva, A. Banchs, C. J. Bernardos"
   publication: "IEEE Network"
   year: 2015
+  pdf: "/publications/pdfs/2015-donato-ieeenetwork-often.pdf"
   type: "journal"
-  categories: [Journal, JCR, Energy, NFV/Cloud]
+  categories: [Journal, JCR, Energy, NFV/Cloud, JCR Q1]
   path: "http://dx.doi.org/10.1109/MNET.2015.7166191"
+  jcr_q: "Q1"
+  jcr_if: "2.899"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "4/51"
 
 - title: "Experimenting with Commodity 802.11 Hardware: Overview and Future Directions"
   authors: "P. Serrano, P. Salvador, V. Mancuso, Y. Grunenberger"
   publication: "IEEE Communications Surveys and Tutorials"
   year: 2015
+  pdf: "/publications/pdfs/2015-serrano-cst-80211survey.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Measurements]
+  categories: [Journal, JCR, WiFi, Measurements, JCR Q1]
   path: "http://dx.doi.org/10.1109/COMST.2015.2417493"
+  jcr_q: "Q1"
+  jcr_if: "9.22"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "1/144"
 
 - title: "Adaptive Mechanism for Distributed Opportunistic Scheduling"
   authors: "A. Garcia-Saavedra, A. Banchs, P. Serrano, J. Widmer"
   publication: "IEEE Transactions on Wireless Communications"
   year: 2015
+  pdf: "/publications/pdfs/2014-garcia-saavedra-twc-ados.pdf"
   type: "journal"
-  categories: [Journal, JCR, Control Theory]
+  categories: [Journal, JCR, Control Theory, JCR Q1]
   path: "http://dx.doi.org/10.1109/TWC.2015.2407367"
 
 # 30 
+  jcr_q: "Q1"
+  jcr_if: "2.925"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "6/82"
 
 - title: "SOLOR: Self-Optimizing WLANs with Legacy-Compatible Opportunistic Relays"
   authors: "A. Garcia-Saavedra, B. Rengarajan, P. Serrano, D. Camps-Mur, X. Costa-Perez"
   publication: "IEEE/ACM Transactions on Networking"
   year: 2015
+  pdf: "/publications/pdfs/2014-garcia-saavedra-ton-solor.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q1]
   path: "http://dx.doi.org/10.1109/TNET.2014.2321975"
+  jcr_q: "Q1"
+  jcr_if: "2.186"
+  jcr_cat: "Computer Science, Theory & Methods"
+  jcr_rank: "12/105"
 
 - title: "Per-frame Energy Consumption in 802.11 Devices and its Implication on Modeling and Design"
   authors: "P. Serrano, A. Garcia-Saavedra, G. Bianchi, A. Banchs, A. Azcorra"
   publication: "IEEE/ACM Transactions on Networking"
   year: 2015
+  pdf: "/publications/pdfs/2014-serrano-ton-energy.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q1]
   path: "http://dx.doi.org/10.1109/TNET.2014.2322262"
+  jcr_q: "Q1"
+  jcr_if: "2.186"
+  jcr_cat: "Computer Science, Theory & Methods"
+  jcr_rank: "12/105"
 
 - title: "An Architecture for Software Defined Wireless Networking"
   authors: "C. J. Bernardos, A. de la Oliva, P. Serrano, A. Banchs, L. M. Contreras, H. Jin, J. C. Zuñiga"
   publication: "IEEE Wireless Communications"
   year: 2014
   type: "journal"
-  categories: [Journal, JCR, NFV/Cloud, WiFi]
+  categories: [Journal, JCR, NFV/Cloud, WiFi, JCR Q1]
   path: "http://dx.doi.org/10.1109/MWC.2014.6845049"
+  jcr_q: "Q1"
+  jcr_if: "2.186"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "1/50"
 
 - title: "Energy-efficient Optimization for Distributed Opportunistic Scheduling"
   authors: "A. Garcia-Saavedra, P. Serrano, A. Banchs"
   publication: "IEEE Communications Letters"
   year: 2014
+  pdf: "/publications/pdfs/2014-garcia-saavedra-commlett-green-ados.pdf"
   type: "journal"
-  categories: [Journal, JCR, Energy, Control Theory]
+  categories: [Journal, JCR, Energy, Control Theory, JCR Q2]
   path: "http://dx.doi.org/10.1109/LCOMM.2014.2315210"
+  jcr_q: "Q2"
+  jcr_if: "1.268"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "31/77"
 
 - title: "Performance Analysis and Algorithm Selection for Reliable Multicast in IEEE 802.11aa Wireless LAN"
   authors: "A. Banchs, A. de la Oliva, L. Eznarriaga, D. R. Kowalski, P. Serrano"
   publication: "IEEE Transactions on Vehicular Technology"
   year: 2014
+  pdf: "/publications/pdfs/2014-banchs-tvt-performance.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q1]
   path: "http://dx.doi.org/10.1109/TVT.2014.2306014"
+  jcr_q: "Q1"
+  jcr_if: "1.978"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "16/77"
 
 - title: "VoIPiggy: Analysis and Implementation of a Mechanism to Boost Capacity in IEEE 802.11 WLANs Carrying VoIP traffic"
   authors: "P. Salvador, V. Mancuso, P. Serrano, F. Gringoli, A. Banchs"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2014
+  pdf: "/publications/pdfs/2013-salvador-tmc-voipiggy.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q1]
   path: "http://dx.doi.org/10.1109/TMC.2013.114"
+  jcr_q: "Q1"
+  jcr_if: "2.543"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "6/77"
 
 - title: "A First Implementation and Evaluation of the IEEE 802.11aa Group Addressed Transmission Service"
   authors: "P. Salvador, L. Cominardi, F. Gringoli, P. Serrano"
   publication: "ACM Computer Communication Review"
   year: 2014
+  pdf: "/publications/pdfs/2013-salvador-ccr-80211aa.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Measurements]
+  categories: [Journal, JCR, WiFi, Measurements, JCR Q2]
   path: "http://dx.doi.org/10.1145/2567561.2567567"
+  jcr_q: "Q2"
+  jcr_if: "1.116"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "60/139"
 
 - title: "A Game Theoretic Approach to Distributed Opportunistic Scheduling"
   authors: "A. Banchs, A. Garcia-Saavedra, P. Serrano, J. Widmer"
   publication: "IEEE/ACM Transactions on Networking"
   year: 2013
+  pdf: "/publications/pdfs/2012-banchs-ton-game.pdf"
   type: "journal"
-  categories: [Journal, JCR, Control Theory]
+  categories: [Journal, JCR, Control Theory, JCR Q1]
   path: "http://dx.doi.org/10.1109/TNET.2012.2228500"
+  jcr_q: "Q1"
+  jcr_if: "1.986"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "6/50"
 
 - title: "Device to device communications with WiFi Direct: overview and experimentation"
   authors: "D. Camps-Mur, A. Garcia-Saavedra, P. Serrano"
   publication: "IEEE Wireless Communications"
   year: 2013
   type: "journal"
-  categories: [Journal, JCR, WiFi, Measurements]
+  categories: [Journal, JCR, WiFi, Measurements, JCR Q1]
   path: "http://dx.doi.org/10.1109/MWC.2013.6549288"
+  jcr_q: "Q1"
+  jcr_if: "6.524"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "1/248"
 
 - title: "Control Theoretic Optimization of 802.11 WLANs: Implementation and Experimental Evaluation"
   authors: "P. Serrano, P. Patras, A. Mannocci, V. Mancuso, A. Banchs"
   publication: "Elsevier Computer Networks"
   year: 2013
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q2]
   path: "http://dx.doi.org/10.1016/j.comnet.2012.09.010"
 
 # 20 
+  jcr_q: "Q2"
+  jcr_if: "1.282"
+  jcr_cat: "Computer Science, Hardware & Architecture"
+  jcr_rank: "17/50"
 
 - title: "Greening Wireless Communications: Status and Future Directions"
   authors: "P. Serrano, A. de la Oliva, P. Patras, V. Mancuso, A. Banchs"
   publication: "Elsevier Computer Communications"
   year: 2012
   type: "journal"
-  categories: [Journal, JCR, Energy]
+  categories: [Journal, JCR, Energy, JCR Q2]
   path: "http://dx.doi.org/10.1016/j.comcom.2012.06.011"
+  jcr_q: "Q2"
+  jcr_if: "1.079"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "35/78"
 
 - title: "Providing Throughput and Fairness Guarantees in Virtualized WLANs through Control Theory"
   authors: "A. Banchs, P. Serrano, P. Patras, M. Natkaniec"
   publication: "Springer Mobile Networks and Applications"
   year: 2012
+  pdf: "/publications/pdfs/2012_banchs_monet_vaps.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q2]
   path: "http://dx.doi.org/10.1007/s11036-012-0382-2"
+  jcr_q: "Q2"
+  jcr_if: "1.116"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "60/139"
 
 - title: "Throughput and energy-aware routing for 802.11 based Mesh Networks"
   authors: "A. de la Oliva, A. Banchs, P. Serrano"
   publication: "Elsevier Computer Communications"
   year: 2012
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q2]
   path: "http://dx.doi.org/10.1016/j.comcom.2012.04.004"
+  jcr_q: "Q2"
+  jcr_if: "1.079"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "35/78"
 
 - title: "Balancing Energy Efficiency and Throughput Fairness in IEEE 802.11 WLANs"
   authors: "A. Garcia-Saavedra, P. Serrano, A. Banchs, M. Hollick"
   publication: "Elsevier Pervasive and Mobile Computing"
   year: 2012
+  pdf: "/publications/pdfs/2012_garcia-saavedra_pmc_balancing.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q1]
   path: "http://dx.doi.org/10.1016/j.pmcj.2012.03.006"
+  jcr_q: "Q1"
+  jcr_if: "1.629"
+  jcr_cat: "Computer Science, Information Systems"
+  jcr_rank: "27/132"
 
 - title: "Providing Throughput Guarantees in Heterogeneous Wireless Mesh Networks"
   authors: "A. de la Oliva, A. Banchs, P. Serrano, F. Zdarsky"
   publication: "Wiley Wireless Communications and Mobile Computing"
   year: 2014
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q3]
   path: "http://dx.doi.org/10.1002/wcm.2192"
+  jcr_q: "Q3"
+  jcr_if: "0.863"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "41/78"
 
 - title: "A Control Theoretic Scheme for Efficient Video Transmission over IEEE 802.11e EDCA WLANs"
   authors: "P. Patras, A. Banchs, P. Serrano"
   publication: "ACM Transactions on Multimedia Computing, Communications and Applications"
   year: 2012
+  pdf: "/publications/pdfs/2012_patras_tomccap_video.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q2]
   path: "http://doi.acm.org/10.1145/2240136.2240142"
+  jcr_q: "Q2"
+  jcr_if: "0.935"
+  jcr_cat: "Computer Science, Theory & Methods"
+  jcr_rank: "37/100"
 
 - title: "A Control Theoretic Approach to Distributed Optimal Configuration of 802.11 WLANs"
   authors: "P. Patras, A. Banchs, P. Serrano, A. Azcorra"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2011
+  pdf: "/publications/pdfs/2011_patras_tmc_control.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q1]
   path: "http://doi.ieeecomputersociety.org/10.1109/TMC.2010.231"
+  jcr_q: "Q1"
+  jcr_if: "2.283"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "9/79"
 
 - title: "On the Trade-Off between Throughput Maximization and Energy Consumption Minimization in IEEE 802.11 WLANs"
   authors: "P. Serrano, M. Hollick, A. Banchs"
   publication: "Journal of Communications and Networks"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_jcn_onthetradeoff.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Energy]
+  categories: [Journal, JCR, WiFi, Energy, JCR Q4]
   path: "#"
+  jcr_q: "Q4"
+  jcr_if: "0.351"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "61/81"
 
 - title: "Optimal Configuration of 802.11e EDCA for Real-Time and Data Traffic"
   authors: "A. Banchs, P. Serrano, P. Patras, A. Azcorra"
   publication: "IEEE Transactions on Vehicular Technology"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_tvt_optimal.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q1]
   path: "http://dx.doi.org/10.1109/TVT.2010.2043274"
+  jcr_q: "Q1"
+  jcr_if: "1.49"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "18/80"
 
 - title: "Providing Service Guarantees in 802.11e EDCA WLANs with legacy stations"
   authors: "A. Banchs, P. Serrano, L. Vollero"
   publication: "IEEE Transactions on Mobile Computing"
   year: 2010
+  pdf: "/publications/pdfs/2010_banchs_tmc_providing.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q1]
   path: "http://doi.ieeecomputersociety.org/10.1109/TMC.2010.52"
 
 # 10 
+  jcr_q: "Q1"
+  jcr_if: "2.381"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "5/80"
 
 - title: "Detecting Selfish Configurations in 802.11 WLANs"
   authors: "P. Serrano, A. Banchs, V. Targon, J. F. Kukielka"
   publication: "IEEE Communications Letters"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_commlett_detecting.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi]
+  categories: [Journal, JCR, WiFi, JCR Q2]
   path: "http://dx.doi.org/10.1109/LCOMM.2010.02.092026"
+  jcr_q: "Q2"
+  jcr_if: "1.06"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "29/80"
 
 - title: "FloorNet: Deployment and Evaluation of a Multihop Wireless 802.11 Testbed"
   authors: "P. Serrano, C. J. Bernardos, A. de la Oliva, A. Banchs, I. Soto, M. Zink"
   publication: "EURASIP Journal on Wireless Communications and Networking"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_eurasip_floornet.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Measurements]
+  categories: [Journal, JCR, WiFi, Measurements, JCR Q2]
   path: "#"
+  jcr_q: "Q2"
+  jcr_if: "0.815"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "40/80"
 
 - title: "A Control Theoretic Approach for Throughput Optimization in IEEE 802.11e EDCA WLANs"
   authors: "P. Patras, A. Banchs, P. Serrano"
   publication: "Springer Mobile Networks and Applications"
   year: 2009
+  pdf: "/publications/pdfs/2009_patras_monet_control.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, Control Theory]
+  categories: [Journal, JCR, WiFi, Control Theory, JCR Q2]
   path: "#"
+  jcr_q: "Q2"
+  jcr_if: "1.013"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "28/77"
 
 - title: "Revisiting 802.11e EDCA performance analysis"
   authors: "A. Banchs, P. Serrano"
   publication: "Wireless Personal Communications"
   year: 2007
   type: "journal"
-  categories: [Journal, JCR, WiFi]
+  categories: [Journal, JCR, WiFi, JCR Q3]
   path: "#"
+  jcr_q: "Q3"
+  jcr_if: "0.23"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "47/66"
 
 - title: "Reducing the Impact of Legacy Stations on Voice Traffic in 802.11e EDCA WLANs"
   authors: "A. Banchs, P. Serrano, L. Vollero"
   publication: "IEEE Communications Letters"
   year: 2007
+  pdf: "/publications/pdfs/2007_banchs_commlett_reducing.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q2]
   path: "http://dx.doi.org/10.1109/LCOM.2007.348291"
+  jcr_q: "Q2"
+  jcr_if: "0.869"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "21/66"
 
 - title: "A Throughput and Delay Model for IEEE 802.11e EDCA Under Non Saturation"
   authors: "P. Serrano, A. Banchs, A. Azcorra"
   publication: "Wireless Personal Communications"
   year: 2007
+  pdf: "/publications/pdfs/2007_serrano_wpc_throughput.pdf"
   type: "journal"
-  categories: [Journal, JCR, WiFi]
+  categories: [Journal, JCR, WiFi, JCR Q3]
   path: "#"
+  jcr_q: "Q3"
+  jcr_if: "0.23"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "47/66"
 
 - title: "Network Controlled Handovers: Challenges and Possibilities"
   authors: "T. Melia, A. de la Oliva, I. Soto, P. Serrano, R. L. Aguiar"
   publication: "Wireless Personal Communications"
   year: 2007
   type: "journal"
-  categories: [Journal, JCR, 5G/6G]
+  categories: [Journal, JCR, 5G/6G, JCR Q3]
   path: ""
+  jcr_q: "Q3"
+  jcr_if: "0.23"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "47/66"
 
 - title: "Proportional Fair Throughput Allocation in Multirate IEEE 802.11e Wireless LANs"
   authors: "A. Banchs, P. Serrano, H. Oliver"
   publication: "Springer Wireless Networks"
   year: 2007
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q2]
   path: "https://doi.org/10.1007/s11276-006-6972-9"
+  jcr_q: "Q2"
+  jcr_if: "0.741"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "26/66"
 
 - title: "End-to-end Delay Analysis and Admission Control in 802.11 DCF WLANs"
   authors: "A. Banchs, P. Serrano, A. Azcorra"
   publication: "Elsevier Computer Communications"
   year: 2006
   type: "journal"
-  categories: [Journal, JCR, WiFi, QoS/Reliability]
+  categories: [Journal, JCR, WiFi, QoS/Reliability, JCR Q3]
   path: "http://dx.doi.org/10.1016/j.comcom.2005.08.006"
+  jcr_q: "Q3"
+  jcr_if: "0.444"
+  jcr_cat: "Engineering, Electrical & Electronic"
+  jcr_rank: "143/206"
 
 - title: "Usability and Evaluation of a Deployed 4G Network Prototype"
   authors: "A. Cuevas, P. Serrano, J. I. Moreno, C. J. Bernardos, J. Jaehnert, R. L. Aguiar, V. Marques"
   publication: "Journal of Communications and Networks"
   year: 2005
+  pdf: "/publications/pdfs/2005_cuevas_jcn_usability.pdf"
   type: "journal"
-  categories: [Journal, JCR, 5G/6G, Measurements]
+  categories: [Journal, JCR, 5G/6G, Measurements, JCR Q3]
   path: "#"
+  jcr_q: "Q3"
+  jcr_if: "0.457"
+  jcr_cat: "Telecommunications"
+  jcr_rank: "32/59"
 
 - title: "Modeling and exploiting the relation between packet losses and hidden traffic"
   authors: "M. Portoles-Comeras, A. Cabellos-Aparicio, P. Serrano, J. Mangues-Bafalluy, J. Nunez-Martinez, M. Sole, A. Banchs, J. Domingo-Pascual"
   publication: "IEEE Wireless Communications Letters"
   year: 2013
+  pdf: "/publications/pdfs/2013-portolescomeras-wircomlet-modeling.pdf"
   type: "journal"
   categories: [Journal, WiFi]
   path: "http://dx.doi.org/10.1109/WCL.2013.050613.130159"
@@ -570,45 +887,65 @@
   publication: "ACM CoNEXT 2025"
   year: 2025
   type: "selected_conf"
-  categories: [Conference, Vehicular, QoS/Reliability]
+  categories: [Conference, Vehicular, QoS/Reliability, CORE, CORE A]
+  core: "A"
+  core_year: "2023"
+  core_url: "https://portal.core.edu.au/conf-ranks/24/"
 
 - title: "Multiscale Radio Reconfigurations: A Trace-Driven Approach to Estimating Network Performance"
   authors: "A. P. Bianzino, J. M. Montes-Lopez, P. Serrano, A. A. de A. Rocha"
   publication: "IEEE Wireless Communications & Networking Conference (WCNC)"
   year: 2025
+  pdf: "/publications/pdfs/2025-bianzino-wcnc-multiscale.pdf"
   type: "selected_conf"
-  categories: [Conference, 5G/6G, Measurements]
+  categories: [Conference, 5G/6G, Measurements, CORE, CORE B]
+  core: "B"
+  core_year: "2023"
+  core_url: "https://portal.core.edu.au/conf-ranks/760/"
 
 - title: "Sustainable Provision of URLLC Services for V2N: Analysis and Optimal Configuration"
   authors: "L. Chatzieleftheriou, J. Pérez-Valero, J. Martín-Pérez, P. Serrano, A. Banchs"
   publication: "ACM MobiHoc 2024"
   year: 2024
+  pdf: "/publications/pdfs/2024-livia-mohihoc-sustainable.pdf"
   type: "selected_conf"
-  categories: [Conference, Vehicular, Energy]
+  categories: [Conference, Vehicular, Energy, CORE, CORE A]
   path: "https://doi.org/10.1145/3641512.3686363"
+  core: "A"
+  core_year: "2023"
+  core_url: "https://portal.core.edu.au/conf-ranks/58/"
 
 - title: "Nuberu: Reliable RAN Virtualization in Shared Platforms"
   authors: "G. Garcia-Aviles, A. Garcia-Saavedra, M. Gramaglia, X. Costa-Perez, P. Serrano, A. Banchs"
   publication: "ACM MobiCom 2021"
   year: 2021
+  pdf: "/publications/pdfs/2022-garciaaviles-mobicom-nuberu.pdf"
   type: "selected_conf"
-  categories: [Conference, Network Slicing, 5G/6G]
+  categories: [Conference, Network Slicing, 5G/6G, CORE, "CORE A*"]
   path: "https://doi.org/10.1145/3447993.3483266"
+  core: "A*"
+  core_year: "2021"
+  core_url: "https://portal.core.edu.au/conf-ranks/27/"
 
 - title: "Protecting against Website Fingerprinting with Multihoming"
   authors: "S. Henri, G. García-Avilés, P. Serrano, A. Banchs, P. Thiran"
   publication: "20th Privacy Enhancing Technologies Symposium (PETS 2020)"
   year: 2020
+  pdf: "/publications/pdfs/2020-henri-pets-hywf.pdf"
   type: "selected_conf"
-  categories: [Conference, QoS/Reliability]
+  categories: [Conference, QoS/Reliability, CORE, CORE A]
   path: "https://doi.org/10.2478/popets-2020-0019"
 
 # 20
+  core: "A"
+  core_year: "2021"
+  core_url: "https://portal.core.edu.au/conf-ranks/1442/"
 
 - title: "Design and Validation of a Multi-service 5G Network with QoE-aware Orchestration"
   authors: "M. Gramaglia, I. Labrador, F. Gringoli, G. García-Avilés, P. Serrano"
   publication: "ACM WiNTECH 2018"
   year: 2018
+  pdf: "/publications/pdfs/2018-gramaglia-wintech-multiservice.pdf"
   type: "selected_conf"
   categories: [Conference, 5G/6G, NFV/Cloud]
 
@@ -616,20 +953,29 @@
   authors: "G. Garcia-Aviles, M. Gramaglia, P. Serrano, M. Portoles-Comeras, A. Banchs, F. Maino"
   publication: "IEEE ICC 2018"
   year: 2018
+  pdf: "/publications/pdfs/2018-garcia-icc-semper.pdf"
   type: "selected_conf"
-  categories: [Conference, NFV/Cloud]
+  categories: [Conference, NFV/Cloud, CORE, CORE B]
+  core: "B"
+  core_year: "2018"
+  core_url: "https://portal.core.edu.au/conf-ranks/634/"
 
 - title: "Revisiting 802.11 Rate Adaptation from Energy Consumption's Perspective"
   authors: "I. Ucar, C. Donato, P. Serrano, A. García-Saavedra, A. Azcorra, A. Banchs"
   publication: "ACM MSWiM 2016"
   year: 2016
+  pdf: "/publications/pdfs/2016-ucar-mswin-revisiting.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, Energy]
+  categories: [Conference, WiFi, Energy, CORE, CORE A]
+  core: "A"
+  core_year: "2017"
+  core_url: "https://portal.core.edu.au/conf-ranks/76/"
 
 - title: "srsLTE: An Open-Source Platform for LTE Evolution and Experimentation"
   authors: "I. Gomez-Miguelez, A. Garcia-Saavedra, P. D. Sutton, P. Serrano, C. Cano, D. J. Leith"
   publication: "ACM WiNTECH 2016 (Best paper award)"
   year: 2016
+  pdf: "/publications/pdfs/2016-gomez-wintech-srsLTE.pdf"
   type: "selected_conf"
   categories: [Conference, 5G/6G, Measurements]
 
@@ -637,6 +983,7 @@
   authors: "J. Ortín, P. Serrano, C. Donato"
   publication: "SustainIT 2015"
   year: 2015
+  pdf: "/publications/pdfs/2015-ortin-sustainit-startup.pdf"
   type: "selected_conf"
   categories: [Conference, WiFi, Energy]
 
@@ -644,46 +991,67 @@
   authors: "P. Salvador, F. Gringoli, P. Serrano, N. Facchi, S. Paris"
   publication: "IEEE ICC 2015"
   year: 2015
+  pdf: "/publications/pdfs/2015-salvador-icc-making.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi]
+  categories: [Conference, WiFi, CORE, CORE B]
+  core: "B"
+  core_year: "2017"
+  core_url: "https://portal.core.edu.au/conf-ranks/634/"
 
 - title: "Energy Consumption Savings with 3G Offload"
   authors: "M. I. Sanchez, C. J. Bernardos, A. de la Oliva, P. Serrano"
   publication: "IEEE VTC-Fall 2013"
   year: 2013
+  pdf: "/publications/pdfs/2013-sanchez-vtc-energy.pdf"
   type: "selected_conf"
-  categories: [Conference, 5G/6G, Energy]
+  categories: [Conference, 5G/6G, Energy, CORE, CORE B]
+  core: "B"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/757/"
 
 - title: "Performance Evaluation of the IEEE 802.11aa Multicast Mechanisms for Video Streaming"
   authors: "A. de la Oliva, P. Serrano, P. Salvador, A. Banchs"
   publication: "IEEE WoWMoM 2013"
   year: 2013
+  pdf: "/publications/pdfs/2013-salvador-wowmom-80211aa.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, QoS/Reliability]
+  categories: [Conference, WiFi, QoS/Reliability, CORE, CORE A]
+  core: "A"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/691/"
 
 - title: "Energy consumption anatomy of 802.11 devices and its implication on modeling and design"
   authors: "A. Garcia-Saavedra, P. Serrano, A. Banchs, G. Bianchi"
   publication: "ACM CoNEXT 2012"
   year: 2012
+  pdf: "/publications/pdfs/2012-garciasaavedra-conext-xfactor.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, Energy]
+  categories: [Conference, WiFi, Energy, CORE, CORE A]
   path: "http://doi.acm.org/10.1145/2413176.2413197"
+  core: "A"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/24/"
 
 - title: "Distributed Opportunistic Scheduling: A Control Theoretic Approach"
   authors: "A. Garcia-Saavedra, A. Banchs, P. Serrano, J. Widmer"
   publication: "IEEE INFOCOM 2012"
   year: 2012
+  pdf: "/publications/pdfs/2012_garcia-saavedra_infocom_DOS.pdf"
   type: "selected_conf"
-  categories: [Conference, Control Theory]
+  categories: [Conference, Control Theory, CORE, "CORE A*"]
   path: "http://dx.doi.org/10.1109/INFCOM.2012.6195795"
   
   
 # 10
+  core: "A*"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/2074/"
 
 - title: "VoIPiggy: Implementation and evaluation of a mechanism to boost voice capacity in 802.11 WLANs"
   authors: "P. Salvador, F. Gringoli, V. Mancuso, P. Serrano, A. Mannocci, A. Banchs"
-  publication: "IEEE INFOCOM 2012"
+  publication: "IEEE INFOCOM 2012 Workshops"
   year: 2012
+  pdf: "/publications/pdfs/2012_salvador_infocom_voipiggy.pdf"
   type: "selected_conf"
   categories: [Conference, WiFi, QoS/Reliability]
 
@@ -691,20 +1059,29 @@
   authors: "A. Garcia-Saavedra, P. Serrano, A. Banchs, M. Hollick"
   publication: "IEEE WoWMoM 2011"
   year: 2011
+  pdf: "/publications/pdfs/2011_garcia-saavedra_wowmom_energy-efficient.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, Energy]
+  categories: [Conference, WiFi, Energy, CORE, CORE A]
+  core: "A"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/691/"
 
 - title: "New Insights from the Analysis of Free Flow Vehicular Traffic in Highways"
   authors: "M. Gramaglia, P. Serrano, J. A. Hernandez, M. Calderon, C. J. Bernardos"
   publication: "IEEE WoWMoM 2011"
   year: 2011
+  pdf: "/publications/pdfs/2011_gramaglia_wowmom_newinsights.pdf"
   type: "selected_conf"
-  categories: [Conference, Vehicular, Measurements]
+  categories: [Conference, Vehicular, Measurements, CORE, CORE A]
+  core: "A"
+  core_year: "2013"
+  core_url: "https://portal.core.edu.au/conf-ranks/691/"
 
 - title: "On the Energy Efficiency of IEEE 802.11 WLANs"
   authors: "P. Serrano, A. García-Saavedra, M. Hölllick, A. Banchs"
   publication: "European Wireless 2010"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_ew_ontheenergy.pdf"
   type: "selected_conf"
   categories: [Conference, WiFi, Energy]
 
@@ -712,6 +1089,7 @@
   authors: "P. Serrano, C. J. Bernardos, A. de la Oliva, I. Soto"
   publication: "European Wireless 2010"
   year: 2010
+  pdf: "/publications/pdfs/2010_serrano_ew_lessons.pdf"
   type: "selected_conf"
   categories: [Conference, WiFi, Measurements]
 
@@ -719,42 +1097,62 @@
   authors: "P. Serrano, M. Zink, J. Kurose"
   publication: "IEEE INFOCOM 2009"
   year: 2009
+  pdf: "/publications/pdfs/2009_serrano_infocom_assessing.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, Measurements]
+  categories: [Conference, WiFi, Measurements, CORE, "CORE A*"]
   path: "http://dx.doi.org/10.1109/INFCOM.2009.5062021"
+  core: "A*"
+  core_year: "2008"
+  core_url: "https://portal.core.edu.au/conf-ranks/2074/"
 
 - title: "Optimal Configuration of 802.11e EDCA under Voice Traffic"
   authors: "P. Serrano, A. Banchs, J. F. Kukielka"
   publication: "IEEE Globecom 2007"
   year: 2007
+  pdf: "/publications/pdfs/2007_serrano_globecom_optimal.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, QoS/Reliability]
+  categories: [Conference, WiFi, QoS/Reliability, CORE, CORE B]
+  core: "B"
+  core_year: "2008"
+  core_url: "https://portal.core.edu.au/conf-ranks/2030/"
 
 - title: "Fast Robust Hashing"
   authors: "M. Urueña, D. Larrabeiti, P. Serrano"
   publication: "IEEE Globecom 2006"
   year: 2006
+  pdf: "/publications/pdfs/2006_uruena_globecom_fast.pdf"
   type: "selected_conf"
-  categories: [Conference, QoS/Reliability]
+  categories: [Conference, QoS/Reliability, CORE, CORE B]
+  core: "B"
+  core_year: "2008"
+  core_url: "https://portal.core.edu.au/conf-ranks/2030/"
 
 - title: "Performance Anomalies of Nonoptimally Configured Wireless LANs"
   authors: "P. Serrano, A. Banchs, T. Melia, L. Vollero"
   publication: "IEEE WCNC 2006"
   year: 2006
+  pdf: "/publications/pdfs/2006_serrano_wcnc_performance.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi]
+  categories: [Conference, WiFi, CORE, CORE B]
+  core: "B"
+  core_year: "2008"
+  core_url: "https://portal.core.edu.au/conf-ranks/760/"
 
 - title: "Detection of Malicious Parameter Configurations in 802.11e EDCA"
   authors: "P. Serrano, A. Banchs, J. F. Kukielka"
   publication: "IEEE Globecom 2005"
   year: 2005
+  pdf: "/publications/pdfs/2005_serrano_globecom_detection.pdf"
   type: "selected_conf"
-  categories: [Conference, WiFi, QoS/Reliability]
+  categories: [Conference, WiFi, QoS/Reliability, CORE, CORE B]
   
   
 # Other
 
 # 32
+  core: "B"
+  core_year: "2008"
+  core_url: "https://portal.core.edu.au/conf-ranks/2030/"
 
 - title: "An AI-Enhanced Framework for Secure and Trustworthy 6G Services: The PAISES-6G Approach"
   authors: "J. M. Montes-Lopez, C. Arellano, M. Bargis, L. Bianchi, L. Cabanillas, I. Dragus, G. Ferranti, M. Fiore, J. Fuster, P. Giardina, R. Gonzalez, F. Gringoli, V. Lefebvre, T. Michalidis, M. Guglielmo, R. Odarchenko, H.  Osman, P. Patras, A. Rahman, P. Serrano"
@@ -784,6 +1182,7 @@
   authors: "L. Cabanillas, J. M. Montes-Lopez, D. R. López, P. Serrano"
   publication: "2025 EuCNC & 6G Summit"
   year: 2025
+  pdf: "/publications/pdfs/2025-cabanillas-eucnc-debac.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Machine Learning]
 
@@ -791,6 +1190,7 @@
   authors: "J. Pérez-Valero, A. Virdis, A. G. Sánchez, C. Ntogkas, P. Serrano, et al."
   publication: "IEEE GLOBECOM 2022 Workshop (6GARCH)"
   year: 2022
+  pdf: "/publications/pdfs/2022-perezvalero-globecomworkshop-hexa-x.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, NFV/Cloud]
 
@@ -819,6 +1219,7 @@
   authors: "W. Nakimuli, G. Landi, R. Perez, M. Pergolesi, M. M. Roselló, et al."
   publication: "IEEE 3rd 5G World Forum (5GWF)"
   year: 2020
+  pdf: "/publications/pdfs/2020-nakimuli-5GWF-automatic.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Measurements]
 
@@ -826,6 +1227,7 @@
   authors: "M. Gramaglia, P. Serrano, A. Banchs, G. García, A. Garcia-Saavedra, R. Perez"
   publication: "IFIP Networking 2020 (Network Slicing Workshop)"
   year: 2020
+  pdf: "/publications/pdfs/2020-gramaglia-ifip-termini.pdf"
   type: "other_conf"
   categories: [Conference, NFV/Cloud, Network Slicing]
 
@@ -833,6 +1235,7 @@
   authors: "R. Pérez, J. Garcia-Reinoso, A. Zabala, P. Serrano, A. Banchs"
   publication: "European Conference on Networks and Communications (EuCNC)"
   year: 2020
+  pdf: "/publications/pdfs/2020-perez-eucnc-monitoring.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Measurements]
 
@@ -840,6 +1243,7 @@
   authors: "D. M. Gutierrez-Estevez, M. Gramaglia, A. de Domenico, N. di Pietro, et al."
   publication: "IEEE WCNCW 2018 (FlexNets Workshop)"
   year: 2018
+  pdf: "/publications/pdfs/2018-gutierrez-wcnc-path.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, NFV/Cloud]
   
@@ -849,6 +1253,7 @@
   authors: "N. Bartzoudis, O. Font-Bach, M. Miozzo, C. Donato, P. Harbanau, et al."
   publication: "Fifth International Workshop (CLEEN 2017)"
   year: 2017
+  pdf: "/publications/pdfs/2017-bartzoudis-cleen-footprint.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Energy]
   path: "http://doi.org/10.23919/CLEEN.2017.8045934"
@@ -871,6 +1276,7 @@
   authors: "A. de la Oliva, L. Eznarriaga, C. J. Bernardos, P. Serrano, A. Vidal"
   publication: "ICT-MobileSummit 2011"
   year: 2011
+  pdf: "/publications/pdfs/2011_oliva_mobilesummit_80221.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G]
 
@@ -878,6 +1284,7 @@
   authors: "N. Bayer, K. Loziak, A. Garcia-Saavedra, C. Sengul, P. Serrano"
   publication: "ACM SIGCOMM 2010 (Demo)"
   year: 2010
+  pdf: "/publications/pdfs/2010-bayer-sigcomm-demo.pdf"
   type: "other_conf"
   categories: [Conference, WiFi, Measurements]
 
@@ -885,6 +1292,7 @@
   authors: "P. Serrano, A. Banchs, M. Hollick, L. Vollero"
   publication: "ICST QShine 2009 (Invited Paper)"
   year: 2009
+  pdf: "/publications/pdfs/2009_serrano_qshine_throughput.pdf"
   type: "other_conf"
   categories: [Conference, WiFi, Energy]
 
@@ -892,6 +1300,7 @@
   authors: "P. Serrano, A. de la Oliva, C. J. Bernardos, I. Soto, A. Banchs, A. Azcorra"
   publication: "IEEE WoWMoM 2009 Workshop - HotMesh (Invited Paper)"
   year: 2009
+  pdf: "/publications/pdfs/2009_serrano_hotmesh_carmen.pdf"
   type: "other_conf"
   categories: [Conference, WiFi, Measurements]
 
@@ -899,6 +1308,7 @@
   authors: "P. Serrano, P. Patras, X. Pérez Costa, B. Gloss, D. Chieng"
   publication: "ICT-MobileSummit 2009"
   year: 2009
+  pdf: "/publications/pdfs/2009_serrano_mobilesummit_mac.pdf"
   type: "other_conf"
   categories: [Conference, WiFi]
 
@@ -906,6 +1316,7 @@
   authors: "P. Serrano, A. Banchs, J. F. Kukielka, G. D'Agostino, S. Murphy"
   publication: "ICT-MobileSummit 2008"
   year: 2008
+  pdf: "/publications/pdfs/2008_serrano_mobilesummit_configuration.pdf"
   type: "other_conf"
   categories: [Conference, WiFi, Measurements]
 
@@ -913,6 +1324,7 @@
   authors: "P. Serrano, A. Banchs"
   publication: "JITEL 2007 (Best Paper Award)"
   year: 2007
+  pdf: "/publications/pdfs/2007_serrano_jitel_configuracion.pdf"
   type: "other_conf"
   categories: [Conference, WiFi, QoS/Reliability]
 
@@ -929,6 +1341,7 @@
   authors: "T. Melia, M. Liebsh, P. Serrano, A. Banchs"
   publication: "World Telecommunications Congress"
   year: 2006
+  pdf: "/publications/pdfs/2006-melia-wtc.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, QoS/Reliability]
 
@@ -943,6 +1356,7 @@
   authors: "P. Serrano, D. Larrabeiti, M. Urueña, A. G. Marques"
   publication: "EUNICE 2005"
   year: 2005
+  pdf: "/publications/pdfs/2005_serrano_eunice_erroraware.pdf"
   type: "other_conf"
   categories: [Conference, Control Theory]
 
@@ -950,6 +1364,7 @@
   authors: "P. Serrano, D. Larrabeiti, A. León"
   publication: "EUNICE 2005"
   year: 2005
+  pdf: "/publications/pdfs/2005_serrano_eunice_tunable.pdf"
   type: "other_conf"
   categories: [Conference, Control Theory]
 
@@ -957,6 +1372,7 @@
   authors: "G. Carneiro, C. Garcia, P. Neves, Z. Chen, et al."
   publication: "IST Mobile & Wireless Communications Summit"
   year: 2005
+  pdf: "/publications/pdfs/2005_carneiro_ist_daidalos.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, QoS/Reliability]
 
@@ -964,6 +1380,7 @@
   authors: "M. Urueña, D. Larrabeiti, P. Serrano"
   publication: "IFIP TC6 Workshops (WCM)"
   year: 2004
+  pdf: "/publications/pdfs/2004_uruena_wcm_scalable.pdf"
   type: "other_conf"
   categories: [Conference, NFV/Cloud]
 
@@ -971,6 +1388,7 @@
   authors: "D. Larrabeiti, R. Romeral, M. Urueña, A. Azcorra, P. Serrano"
   publication: "Quality of Future Internet Services (QofIS 2004)"
   year: 2004
+  pdf: "/publications/pdfs/2004_larrabeiti_qofis_charging.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G]
 
@@ -978,6 +1396,7 @@
   authors: "A. Cuevas, P. Serrano, C. J. Bernardos, J. I. Moreno, et al."
   publication: "IST Mobile and Wireless Communications Summit"
   year: 2004
+  pdf: "/publications/pdfs/2004_cuevas_ist_field.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Measurements]
 
@@ -985,10 +1404,22 @@
   authors: "P. Serrano, C. J. Bernardos, I. Soto, J. I. Moreno"
   publication: "Jornadas Telecom I+D 2003"
   year: 2003
+  pdf: "/publications/pdfs/2003_serrano_telecom_medida.pdf"
   type: "other_conf"
   categories: [Conference, 5G/6G, Measurements]
 
     
+# Books
+
+- title: "Una introducción amable a la teoría de colas"
+  authors: "P. Serrano, J. A. Hernández"
+  publication: "Textbook (in Spanish), Zenodo"
+  year: 2026
+  type: "book"
+  categories: [Book, Teaching]
+  path: "../teoria-colas.qmd"
+  doi: "https://doi.org/10.5281/zenodo.25086600"
+
 # Book Chapters
 
 
@@ -1003,6 +1434,7 @@
   authors: "J. Lessmann, P. Loureiro, J. Fitzpatrick, P. Serrano, A. Banchs"
   publication: "Wireless Multi-Access Environments and Quality of Service Provisioning: Solutions and Applications, IGI Global"
   year: 2011
+  pdf: "/publications/pdfs/2011-lessmann-wmae-towards.pdf"
   type: "book_chapter"
   categories: [Book Chapter, WiFi, QoS/Reliability]
 
@@ -1010,6 +1442,7 @@
   authors: "A. Banchs, P. Serrano"
   publication: "Medium Access Control in Wireless Networks, Nova Science Publishers"
   year: 2008
+  pdf: "/publications/pdfs/2008-banchs-macwn-analysis.pdf"
   type: "book_chapter"
   categories: [Book Chapter, WiFi]
 

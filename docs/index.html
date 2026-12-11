@@ -79,10 +79,10 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-title','listing-publication','listing-year',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-year','listing-title','listing-authors','listing-publication','listing-pdf',{ data: ['index'] },{ data: ['categories'] }],
       page: 25,
     pagination: { item: "<li class='page-item'><a class='page page-link' href='#'></a></li>" },
-      searchColumns: ["listing-title","listing-authors","listing-publication","listing-year","listing-type","listing-categories"],
+      searchColumns: ["listing-title","listing-authors","listing-publication","listing-year","listing-pdf","listing-type","listing-categories","listing-path","listing-jcr_q","listing-jcr_if","listing-jcr_cat","listing-jcr_rank","listing-core","listing-core_year","listing-core_url"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -274,94 +274,49 @@ window.Quarto = {
 </section>
 <section id="recent-publications" class="level2">
 <h2 data-anchor-id="recent-publications">Recent Publications</h2>
-<div id="listing-recent-pubs" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="Q29uZmVyZW5jZSUyQ1dpRmklMkNNZWFzdXJlbWVudHM=">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="" class="no-external">Reducing Mobility Trace Identifiability via Stochastic Roaming in IEEE 802.11 Networks</a>
-</h3>
+<div id="listing-recent-pubs" class="quarto-listing quarto-listing-container-custom">
+<ul class="list pubs-list">
+<li data-index="0" data-categories="Q29uZmVyZW5jZSUyQ1dpRmklMkNNZWFzdXJlbWVudHM=">
+<span class="pl-year">2026</span>
+<div class="pl-body">
+<div class="pl-title">Reducing Mobility Trace Identifiability via Stochastic Roaming in IEEE 802.11 Networks</div>
+<div class="pl-meta">J.M. Montes-Lopez, I. Schweim, M. Gramaglia, <strong>P. Serrano</strong> · <em>2026 Mediterranean Artificial Intelligence and Networking Conference (MAIN 2026)</em></div>
 </div>
-<div class="metadata">
-<a href="" class="no-external">
-<div class="metadata-value listing-publication">
-2026 Mediterranean Artificial Intelligence and Networking Conference (MAIN 2026)
+<span class="pl-links"></span>
+</li>
+<li data-index="1" data-categories="Q29uZmVyZW5jZSUyQzVHJTJGNkclMkNNYWNoaW5lJTIwTGVhcm5pbmc=">
+<span class="pl-year">2026</span>
+<div class="pl-body">
+<div class="pl-title">An AI-Enhanced Framework for Secure and Trustworthy 6G Services: The PAISES-6G Approach</div>
+<div class="pl-meta">J. M. Montes-Lopez, C. Arellano, M. Bargis, L. Bianchi, L. Cabanillas, I. Dragus, G. Ferranti, M. Fiore, J. Fuster, P. Giardina, R. Gonzalez, F. Gringoli, V. Lefebvre, T. Michalidis, M. Guglielmo, R. Odarchenko, H.  Osman, P. Patras, A. Rahman, <strong>P. Serrano</strong> · <em>IEEE CSCN 2026 - SS1: Special Session 1 - AI-Native and Intent-Driven 6G Networks</em></div>
 </div>
-<div class="metadata-value listing-year">
-2026
+<span class="pl-links"></span>
+</li>
+<li data-index="2" data-categories="Q29uZmVyZW5jZSUyQ1dpRmklMkNNZWFzdXJlbWVudHM=">
+<span class="pl-year">2026</span>
+<div class="pl-body">
+<div class="pl-title">Spatiotemporal Characterization of Campus Wi-Fi Activity during the Iberian Peninsula Blackout</div>
+<div class="pl-meta">R. Rodriguez, J. M. Montes-Lopez, <strong>P. Serrano</strong>, M. Gramaglia, A. P. Bianzino · <em>7th International Conference on Communications, Signal Processing, and their Applications (ICCSPA 2026)</em></div>
 </div>
-</a>
+<span class="pl-links"></span>
+</li>
+<li data-index="3" data-categories="Sm91cm5hbCUyQ0pDUiUyQ1ZlaGljdWxhciUyQ0VuZXJneSUyQ0pDUiUyMFEx">
+<span class="pl-year">2025</span>
+<div class="pl-body">
+<div class="pl-title"><a href="https://doi.org/10.1109/TNSM.2025.3605408">Optimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios</a></div>
+<div class="pl-meta">L. E. Chatzieleftheriou, J. Pérez-Valero, J. Martín-Pérez, <strong>P. Serrano</strong> · <em>IEEE Transactions on Network and Service Management</em> <span class="pub-rank top" title="JCR · IF 5.4 · Computer Science, Information Systems: 42/258">JCR Q1</span></div>
 </div>
+<span class="pl-links"><a class="pub-badge pub-pdf" href="./publications/pdfs/2025-livia-tnsm-v2n.pdf" title="Author's copy (PDF)">PDF</a><a class="pub-badge" href="https://doi.org/10.1109/TNSM.2025.3605408" title="Publisher's version">DOI</a></span>
+</li>
+<li data-index="4" data-categories="Sm91cm5hbCUyQ0pDUiUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1dpRmklMkNKQ1IlMjBRMQ==">
+<span class="pl-year">2025</span>
+<div class="pl-body">
+<div class="pl-title"><a href="https://doi.org/10.1016/j.comnet.2025.111571">DiWi: A Transformer-Based Digital Twin for Wireless Mobility</a></div>
+<div class="pl-meta">J. M. Montes-Lopez, <strong>P. Serrano</strong>, M. Gramaglia, A. Banchs · <em>Elsevier Computer Networks</em> <span class="pub-rank top" title="JCR · IF 4.6 · Computer Science, Hardware &amp; Architecture: 11/60">JCR Q1</span></div>
 </div>
-<div class="quarto-post image-right" data-index="1" data-categories="Q29uZmVyZW5jZSUyQzVHJTJGNkclMkNNYWNoaW5lJTIwTGVhcm5pbmc=">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="" class="no-external">An AI-Enhanced Framework for Secure and Trustworthy 6G Services: The PAISES-6G Approach</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="" class="no-external">
-<div class="metadata-value listing-publication">
-IEEE CSCN 2026 - SS1: Special Session 1 - AI-Native and Intent-Driven 6G Networks
-</div>
-<div class="metadata-value listing-year">
-2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="Q29uZmVyZW5jZSUyQ1dpRmklMkNNZWFzdXJlbWVudHM=">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="" class="no-external">Spatiotemporal Characterization of Campus Wi-Fi Activity during the Iberian Peninsula Blackout</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="" class="no-external">
-<div class="metadata-value listing-publication">
-7th International Conference on Communications, Signal Processing, and their Applications (ICCSPA 2026)
-</div>
-<div class="metadata-value listing-year">
-2026
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="Sm91cm5hbCUyQ0pDUiUyQ1ZlaGljdWxhciUyQ0VuZXJneQ==">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="https://doi.org/10.1109/TNSM.2025.3605408" class="no-external">Optimal Scaling and Offloading for Sustainable Provision of Reliable V2N Services in Dynamic and Static Scenarios</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="https://doi.org/10.1109/TNSM.2025.3605408" class="no-external">
-<div class="metadata-value listing-publication">
-IEEE Transactions on Network and Service Management
-</div>
-<div class="metadata-value listing-year">
-2025
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="Sm91cm5hbCUyQ0pDUiUyQ01hY2hpbmUlMjBMZWFybmluZyUyQ1dpRmk=">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="https://doi.org/10.1016/j.comnet.2025.111571" class="no-external">DiWi: A Transformer-Based Digital Twin for Wireless Mobility</a>
-</h3>
-</div>
-<div class="metadata">
-<a href="https://doi.org/10.1016/j.comnet.2025.111571" class="no-external">
-<div class="metadata-value listing-publication">
-Elsevier Computer Networks
-</div>
-<div class="metadata-value listing-year">
-2025
-</div>
-</a>
-</div>
-</div>
-</div>
+<span class="pl-links"><a class="pub-badge pub-pdf" href="./publications/pdfs/2025-montes-comnet-diwi.pdf" title="Author's copy (PDF)">PDF</a><a class="pub-badge" href="https://doi.org/10.1016/j.comnet.2025.111571" title="Publisher's version">DOI</a></span>
+</li>
+</ul>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
 <p><a href="./publications/index.html">View all publications →</a></p>
